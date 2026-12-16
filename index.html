@@ -11,8 +11,8 @@
     <link rel="preload" as="style" href="./css/main.css" onload='this.onload=null,this.rel="stylesheet"'> <noscript>
         <link rel="stylesheet" href="./css/main.css">
     </noscript>
-    <!-- <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin> -->
-    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css"> -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
 </head>
 
 <body>
@@ -123,7 +123,7 @@
             </div>
         </section>
 
-        <!-- <section class="result">
+        <section class="result">
             <div class="result__container">
                 <h2 class="reviews-title">Qatnashchilar <span style="color: #FFDF70;">natijalari</span></h2>
                 <p class="tg-hint">Bitiruvchilarning video fikrlari · surib ko‘ring →</p>
@@ -451,10 +451,10 @@
                     <span>Siz uchun o‘sha kun — bugun.</span>
                 </div>
             </div>
-        </section> -->
+        </section>
 
 
-        <!-- <section class="plan">
+        <section class="plan">
             <div class="solution__container">
                 <h2 id="reviews-title" style="margin-bottom: 26px;">Real <span style="color: #FFDF70;">amaliy
                         reja</span></h2>
@@ -532,10 +532,10 @@
                     </li>
                 </ul>
             </div>
-        </section> -->
+        </section>
 
 
-        <!-- <section class="expensive">
+        <section class="expensive">
             <div class="solution__container">
                 <h2 id="reviews-title" style="margin-bottom: 10px;">1 haftada jami <br> <span style="color: #FFDF70;">21
                         mahal dars</span></h2>
@@ -763,7 +763,7 @@
                         class="payment__offer-link">ommaviy ofertaga</u> rozilik bildirasiz.</p>
             </div>
             </div>
-        </section> -->
+        </section>
     </main>
 
     <div id="registrationModal" class="homeModal registration-modal" style="display: none">
@@ -839,11 +839,11 @@
         </div>
     </div>
 
-    <!-- <script defer src="/js/phoneFormatter.js"></script>
+    <script defer src="/js/phoneFormatter.js"></script>
     <script defer src="/js/thankYou.js"></script>
     <script defer src="/js/app.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script> -->
-    <!-- <script defer> /* 1) Lightbox (rasmni kattalashtirish) */ const box = document.createElement('dialog'); box.className = 'tg-lightbox'; box.innerHTML = '<button class="tg-lightbox-close" type="button" aria-label="Yopish">×</button><img alt="Fikr">'; document.body.appendChild(box); const img = box.querySelector('img'); box.onclick = () => box.close(); document.querySelectorAll('.tg-bubble').forEach(b => b.onclick = () => { const sourceImg = b.querySelector('img'); const certificateSection = b.closest('.certificate-section') || b.closest('section')?.querySelector('h2')?.textContent.includes('natijalari') && b.closest('section'); img.src = certificateSection && sourceImg ? (sourceImg.currentSrc || sourceImg.src) : (b.dataset.full || sourceImg?.src); img.alt = sourceImg?.alt || 'Rasm'; typeof box.showModal === 'function' ? box.showModal() : window.open(img.src, '_blank'); }); /* 2) UTM va tugma havolasi */ const q = new URLSearchParams(location.search), s = new URLSearchParams({ lv: 'dek1' });['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid'].forEach(k => { if (q.get(k)) s.set(k, q.get(k)) }); document.querySelectorAll('.button').forEach(a => { a.href = 'https://thetarget.uz/praktikum/go?' + s; }); /* 3) Natijalar (video) slayderi */ document.querySelectorAll('.result__slider').forEach(el => { new Swiper(el, { slidesPerView: 1.25, spaceBetween: 12, grabCursor: true, on: { slideChange() { el.querySelectorAll('.result__video').forEach(v => v.pause()); } } }); }); /* 4) Telegram fikrlari slayderi */ document.querySelectorAll('.tg-slider').forEach(el => { const nav = el.parentElement.querySelector('.tg-nav'); new Swiper(el, { slidesPerView: 'auto', spaceBetween: 12, grabCursor: true, navigation: nav ? { prevEl: nav.querySelector('[data-dir="-1"]'), nextEl: nav.querySelector('[data-dir="1"]') } : false }); });
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
+    <script defer> /* 1) Lightbox (rasmni kattalashtirish) */ const box = document.createElement('dialog'); box.className = 'tg-lightbox'; box.innerHTML = '<button class="tg-lightbox-close" type="button" aria-label="Yopish">×</button><img alt="Fikr">'; document.body.appendChild(box); const img = box.querySelector('img'); box.onclick = () => box.close(); document.querySelectorAll('.tg-bubble').forEach(b => b.onclick = () => { const sourceImg = b.querySelector('img'); const certificateSection = b.closest('.certificate-section') || b.closest('section')?.querySelector('h2')?.textContent.includes('natijalari') && b.closest('section'); img.src = certificateSection && sourceImg ? (sourceImg.currentSrc || sourceImg.src) : (b.dataset.full || sourceImg?.src); img.alt = sourceImg?.alt || 'Rasm'; typeof box.showModal === 'function' ? box.showModal() : window.open(img.src, '_blank'); }); /* 2) UTM va tugma havolasi */ const q = new URLSearchParams(location.search), s = new URLSearchParams({ lv: 'dek1' });['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid'].forEach(k => { if (q.get(k)) s.set(k, q.get(k)) }); document.querySelectorAll('.button').forEach(a => { a.href = 'https://thetarget.uz/praktikum/go?' + s; }); /* 3) Natijalar (video) slayderi */ document.querySelectorAll('.result__slider').forEach(el => { new Swiper(el, { slidesPerView: 1.25, spaceBetween: 12, grabCursor: true, on: { slideChange() { el.querySelectorAll('.result__video').forEach(v => v.pause()); } } }); }); /* 4) Telegram fikrlari slayderi */ document.querySelectorAll('.tg-slider').forEach(el => { const nav = el.parentElement.querySelector('.tg-nav'); new Swiper(el, { slidesPerView: 'auto', spaceBetween: 12, grabCursor: true, navigation: nav ? { prevEl: nav.querySelector('[data-dir="-1"]'), nextEl: nav.querySelector('[data-dir="1"]') } : false }); });
         /* Taymer: sanani shu yerda o'zgartiring (Toshkent vaqti, +05:00) */
         const START_AT = '2026-12-22T20:00:00+05:00';
         (() => {
@@ -897,7 +897,7 @@
                 }
             })
             .catch(() => { });   
-    </script> -->
+    </script>
 </body>
 
 </html>
