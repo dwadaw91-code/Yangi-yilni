@@ -1111,6 +1111,38 @@
     animation: tap 3.8s ease-in-out infinite;
 }
 
+.boxx {
+    padding: 10px 0 28px 23px;
+    background: linear-gradient(134.51deg, #0A213A 0%, #101419 100%);
+    border: 1px solid #0367FD;
+    border-radius: 22px;
+    max-width: 358px;
+    width: 100%;
+    text-align: start;
+    max-width: 358px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 22px;
+}
+
+.btn {
+    background: linear-gradient(180deg, #B1DEED 0%, #0091D3 55.43%, #0087CE 99.38%);
+    border-radius: 19px;
+    border: 2px solid #006797;
+    box-shadow: 0px 2px 0px 2px #AEEBFF inset, 0px 15px 32px 0px #003F60, 0px 7px 0px 0px #00466A;
+    max-width: 326px;
+    width: 100%;
+    padding: 22px 0;
+    font-family: "Inter Display", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    text-decoration: none;
+    line-height: 130%;
+    margin-left: -8px;
+    text-align: center;
+    color: #003254;
+}
+
 @keyframes tap {
 
     0%,

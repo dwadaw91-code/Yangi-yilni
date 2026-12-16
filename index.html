@@ -6,7 +6,727 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Yangi yilni– yangi natijalar bilan kutib olamiz!</title>
     <style>
-  :root { --ink: #f6f1df; --gold: #ffdf70; --muted: #b7b2a6; --bg: #121212 } * { box-sizing: border-box } body { background: radial-gradient(ellipse 80% 65% at 65% -10%, #d4a93a4f, transparent), linear-gradient(175deg, #201b0f, #121212 75%); margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; -webkit-font-smoothing: antialiased } html, body { overflow-x: hidden; } button, a { font: inherit } a { color: inherit; text-decoration: none } .hero { padding-bottom: 20px; } .hero__container { max-width: 390px; margin: 0 auto; padding: 0 10px; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; } .hero__eyebrow { display: flex; align-items: center; gap: 10px; justify-content: center; max-width: 358px; width: 100%; border-radius: 30px; padding: 0 30px; background-color: #FFFFFF12; border: 1px solid #FFFFFF2E; } .hero__badge { width: 9px; height: 9px; border-radius: 4.5px; background-color: #FF4545; } .hero__greeting { font-family: "Inter Tight", sans-serif; font-weight: 500; font-size: clamp(11.3px, 3.2vw, 14px); line-height: 145%; text-align: center; color: #F6F1DF; } .hero__title { font-family: "Inter Display", sans-serif; font-weight: 700; font-size: clamp(18.5px, 5.7vw, 24px); line-height: 32.01px; text-align: center; text-transform: uppercase; color: #F6F1DF; margin-bottom: -0px; } .hero__description { margin-bottom: 0px; font-family: "Inter Tight", sans-serif; font-weight: 500; font-size: clamp(11px, 3.5vw, 13.3px); line-height: 145%; text-align: center; color: #DDD8CA; } .hero__stats { font-family: "Inter Tight", sans-serif; font-weight: 600; font-size: clamp(11px, 3.5vw, 12px); line-height: 140%; text-align: center; color: #FFDF70; margin-bottom: 21px; } .hero__metrics { width: 100%; max-width: 358px; margin: 0 auto } .hero__metrics-list { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; grid-template-rows: repeat(2, 68px) !important; justify-content: center !important; align-content: center !important; align-items: stretch !important; gap: 8px !important; width: 358px !important; max-width: 100% !important; margin: 0 auto 18px !important; padding: 0 !important; list-style: none !important } .hero__metric { min-width: 0; max-width: none; width: 100%; height: 68px !important; background-color: #FFFFFF08; border-radius: 14px; border: 1px solid #FFDF7040; list-style: none; display: flex; padding: 6px 8px; flex-direction: column; align-items: center; justify-content: center; justify-self: stretch } .hero__metric-value { font-family: "Inter Display", sans-serif; font-weight: 700; font-size: 20px; line-height: 114%; text-align: center; color: #FFDF70; margin-bottom: -5px; } .hero__metric-label { font-family: "Inter Display", sans-serif; font-weight: 700; font-size: 10.7px; line-height: 130%; text-align: center; color: #B7B2A6; } .landing { background-repeat: no-repeat; background: linear-gradient(178.05deg, #201B0F 0%, #121212 75%), radial-gradient(80% 65% at 65% -10%, rgba(212, 169, 58, 0.31) 0%, rgba(212, 169, 58, 0) 100%); background-size: cover; background-position: top; padding: 34px 16px 60px; text-align: center } .tg-section { max-width: 390px; margin: 0 auto; padding: 0 10px; border-top: 1px solid #FFDF702B; padding-top: 32px; } .tg-section h2 { text-align: center; font-size: 24px; line-height: 1.25; margin: 0 0 20px; text-wrap: balance } .tg-section h2 span { color: var(--gold) } .tg-hint { text-align: center; color: var(--muted); font-size: 11.4px; margin: -12px 0 16px } .tg-scroll { display: flex; width: 100%; max-width: 390px; gap: 12px; margin: 0 auto 30px; padding: 4px 2px 0; align-items: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: #ffdf7055 transparent } .tg-card { flex: 0 0 257px !important; max-width: 257px; scroll-snap-align: start; margin: 0; border-radius: 16px; overflow: hidden; background: #0e1621; border: 1px solid #2b3b4d; box-shadow: 0 8px 24px #0006 } .tg-card:nth-child(1), .tg-card:nth-child(2), .tg-card:nth-child(n+3) { flex: 0 0 257px !important; max-width: 257px; } .tg-card .tg-bubble, .tg-card:nth-child(1) .tg-bubble, .tg-card:nth-child(2) .tg-bubble, .tg-card:nth-child(3) .tg-bubble, .tg-card:nth-child(4) .tg-bubble, .tg-card:nth-child(5) .tg-bubble { height: 470px } .tg-head { display: flex; align-items: center; gap: 9px; padding: 9px 12px; background: #17212b; border-bottom: 1px solid #0b121a; font-size: 12px; color: #e9eef3 } .tg-head svg { flex: 0 0 26px } .tg-head b { display: block; font-size: 12px } .tg-head small { display: block; font-size: 10px; color: #7f91a4 } .tg-body { padding: 12px 12px 14px; background: #0e1621 radial-gradient(circle at 20% 10%, #1c2c3d 0, transparent 55%) } .tg-bubble { display: block; width: 100%; padding: 0; border: 0; background: #fff; border-radius: 14px 14px 14px 4px; overflow: hidden; cursor: zoom-in; position: relative } .tg-bubbles { border: none; } .tg-bubble img { display: block; width: 100%; height: 100%; object-fit: fill; flex-shrink: 0; filter: contrast(1.3) brightness(1.02); object-position: top } .tg-card:nth-child(1) .tg-bubble { height: 245px } .tg-card:nth-child(2) .tg-bubble { height: 143px } .tg-card:nth-child(3) .tg-bubble { height: 116px } .tg-card:nth-child(4) .tg-bubble { height: 91px } .tg-card:nth-child(5) .tg-bubble { height: 59px } .tg-bubble::before, .tg-bubble::after { content: none; display: none } .tg-nav { display: flex; justify-content: center; gap: 10px } .tg-nav button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid #ffdf7055; background: #ffffff08; color: var(--gold); font-size: 18px; cursor: pointer } .section-enroll { margin-top: 26px } .button { display: block; width: 358px; max-width: 100%; border: 1px solid #fff0b8; border-radius: 15px; padding: 17px 12px; background: linear-gradient(180deg, #ffe9a6, #f0c95a 55%, #d4a93a); color: #2a1e06; box-shadow: 0 5px 0 #8a6a1c; font-size: 17px; font-weight: 800; text-align: center } .button { position: relative; isolation: isolate; overflow: hidden; outline: 2px solid #ffdf7000; outline-offset: 0; animation: cta-breathe 4.8s ease-in-out infinite, cta-ring 1.8s ease-out infinite } .button::before { content: ""; position: absolute; z-index: 0; inset: -40% auto -40% 0; width: 32%; background: linear-gradient(100deg, #fff0, #fff6 45%, #fff3); transform: translateX(-180%) skewX(-18deg); pointer-events: none; animation: cta-sheen 3.8s ease-in-out infinite } .button:hover, .button:active { filter: brightness(1.05); animation: none } .button:hover { transform: translateY(-2px) } .button:active { transform: translateY(3px) } @keyframes cta-breathe { 0%, 42%, 100% { transform: scale(1) } 16% { transform: scale(1.018) } 28% { transform: scale(1) } } @keyframes cta-sheen { 0%, 52% { transform: translateX(-180%) skewX(-18deg) } 78%, 100% { transform: translateX(360%) skewX(-18deg) } } @keyframes cta-ring { 0% { outline-color: #ffdf70d9; outline-offset: 0 } 80%, 100% { outline-color: #ffdf7000; outline-offset: 16px } } .tg-nav button { transition: transform .15s, background .15s } .tg-nav button:active { transform: scale(.92) } .payment { padding-top: 57px; } .payment__container { max-width: 358px; width: 100%; background: linear-gradient(134.51deg, #3A2B0A 0%, #191710 100%); border-radius: 22px; margin: 0 auto; border: 1px solid #A48B41; padding: 0 0 15px 16px; position: relative; } .payment__content { max-width: 358px; width: 100%; padding: 0 16px 21px; } .payment__title { font-family: "Inter Display", sans-serif; font-weight: 700; font-size: clamp(21px, 6.6vw, 25px); line-height: 125%; text-align: start; } .payment__title span { color: #FFDF70; } .payment__option { font-family: "Inter Tight", sans-serif; font-weight: 500; margin-bottom: -8px; font-size: clamp(14.8px, 4.6vw, 16px); color: #FFFFFF; text-align: start; } .payment__price { color: #3DDC84; font-weight: 700; } .payment__security { font-family: "Inter Display", sans-serif; font-weight: 700; font-size: 9.2px; line-height: 150%; text-align: center; margin-bottom: 12px; padding-top: 10px; color: #B7B2A6; } .payment__offer { font-family: "Inter Tight", sans-serif; font-weight: 500; font-size: 9.5px; line-height: 150%; text-align: center; color: #8F8A7D; } .payment__offer-link { color: white; } .result { padding-bottom: 40px; } .result__container { border-top: 1px solid #FFDF702B; max-width: 390px; margin: 0 auto; padding: 0 10px; position: relative; } .result__slider { overflow: hidden; width: 100%; } .result__row { margin: 0; padding: 0 0 14px; list-style: none; } .result__col { height: auto; } .result__video { display: block; width: 100%; height: 470px; margin: 0; border-radius: 14px; object-fit: cover; background: #080808; } .result__col span { display: block; width: calc(100% - 24px); margin: 12px 12px 4.48px; padding: 0; font-family: "Inter Display", sans-serif; font-weight: 700; font-size: 13px; text-align: left; line-height: 140%; color: #FFDF70; } .result__col p { color: #DDD8CA; font-family: "Inter Display", sans-serif; font-weight: 700; font-size: 12.5px; line-height: 140%; text-align: start; margin: 0 12px 12px; } .tg-slider { overflow: hidden; width: 100%; max-width: 390px; margin: 0 auto 30px; padding: 4px 2px 0; } .tg-slider .tg-scroll { overflow: visible; scroll-snap-type: none; gap: 0; margin: 0; padding: 0; max-width: none; } .tg-slider .tg-card, .tg-slider .tg-card:nth-child(n) { flex: 0 0 auto !important; max-width: none !important; width: 257px !important; /* oldingi kenglik; Swiper 'auto' shuni o'qiydi */ height: auto; } .tg-nav button.swiper-button-disabled { opacity: .35; } @media(max-width:760px) { .landing { padding: 12px 0px 40px } .tg-card { flex-basis: 78% !important } .tg-card:nth-child(1), .tg-card:nth-child(2) { flex-basis: 279px !important } .tg-card:nth-child(n+3) { flex-basis: 348px !important } } @media(min-width:761px) { .landing { padding: 20px 24px 60px } .tg-card, .tg-card:nth-child(n+1) { flex: 0 0 257px !important; max-width: 257px } } @media (max-width:365px) { .payment__content { padding: 0 7px 21px; } .hero__eyebrow { padding: 0 15px; } } @media(prefers-reduced-motion:reduce) { .button, .button::before, .button:hover, .button:active { animation: none } } .certificate-section .tg-card, .certificate-section .tg-card:nth-child(n) { background: transparent; border: 0; border-radius: 0; box-shadow: none; overflow: visible; } .certificate-section .tg-bubbles, .certificate-section .tg-bubble { border: 0; border-radius: 0; background: transparent; } .tg-lightbox { max-width: calc(100vw - 28px); max-height: calc(100vh - 28px); width: auto; height: auto; margin: auto; padding: 8px; border: 0; border-radius: 12px; background: #111; box-shadow: 0 20px 60px #000c; } .tg-lightbox::backdrop { background: #000d; } .tg-lightbox img { display: block; max-width: calc(100vw - 44px); max-height: calc(100vh - 44px); width: auto; margin: 0 auto; height: auto; object-fit: contain; } .tg-lightbox-close { position: absolute; top: 12px; right: 12px; z-index: 2; width: 36px; height: 36px; border: 0; border-radius: 50%; background: #000b; color: #fff; font-size: 26px; line-height: 36px; cursor: pointer; }
+        :root {
+            --ink: #f6f1df;
+            --gold: #ffdf70;
+            --muted: #b7b2a6;
+            --bg: #121212
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            background: radial-gradient(ellipse 80% 65% at 65% -10%, #d4a93a4f, transparent), linear-gradient(175deg, #201b0f, #121212 75%);
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+            -webkit-font-smoothing: antialiased
+        }
+
+        html,
+        body {
+            overflow-x: hidden;
+        }
+
+        button,
+        a {
+            font: inherit
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        .hero {
+            padding-bottom: 20px;
+        }
+
+        .hero__container {
+            max-width: 390px;
+            margin: 0 auto;
+            padding: 0 10px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero__eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            justify-content: center;
+            max-width: 358px;
+            width: 100%;
+            border-radius: 30px;
+            padding: 0 30px;
+            background-color: #FFFFFF12;
+            border: 1px solid #FFFFFF2E;
+        }
+
+        .hero__badge {
+            width: 9px;
+            height: 9px;
+            border-radius: 4.5px;
+            background-color: #FF4545;
+        }
+
+        .hero__greeting {
+            font-family: "Inter Tight", sans-serif;
+            font-weight: 500;
+            font-size: clamp(11.3px, 3.2vw, 14px);
+            line-height: 145%;
+            text-align: center;
+            color: #F6F1DF;
+        }
+
+        .hero__title {
+            font-family: "Inter Display", sans-serif;
+            font-weight: 700;
+            font-size: clamp(18.5px, 5.7vw, 24px);
+            line-height: 32.01px;
+            text-align: center;
+            text-transform: uppercase;
+            color: #F6F1DF;
+            margin-bottom: -0px;
+        }
+
+        .hero__description {
+            margin-bottom: 0px;
+            font-family: "Inter Tight", sans-serif;
+            font-weight: 500;
+            font-size: clamp(11px, 3.5vw, 13.3px);
+            line-height: 145%;
+            text-align: center;
+            color: #DDD8CA;
+        }
+
+        .hero__stats {
+            font-family: "Inter Tight", sans-serif;
+            font-weight: 600;
+            font-size: clamp(11px, 3.5vw, 12px);
+            line-height: 140%;
+            text-align: center;
+            color: #FFDF70;
+            margin-bottom: 21px;
+        }
+
+        .hero__metrics {
+            width: 100%;
+            max-width: 358px;
+            margin: 0 auto
+        }
+
+        .hero__metrics-list {
+            display: grid !important;
+            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+            grid-template-rows: repeat(2, 68px) !important;
+            justify-content: center !important;
+            align-content: center !important;
+            align-items: stretch !important;
+            gap: 8px !important;
+            width: 358px !important;
+            max-width: 100% !important;
+            margin: 0 auto 18px !important;
+            padding: 0 !important;
+            list-style: none !important
+        }
+
+        .hero__metric {
+            min-width: 0;
+            max-width: none;
+            width: 100%;
+            height: 68px !important;
+            background-color: #FFFFFF08;
+            border-radius: 14px;
+            border: 1px solid #FFDF7040;
+            list-style: none;
+            display: flex;
+            padding: 6px 8px;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            justify-self: stretch
+        }
+
+        .hero__metric-value {
+            font-family: "Inter Display", sans-serif;
+            font-weight: 700;
+            font-size: 20px;
+            line-height: 114%;
+            text-align: center;
+            color: #FFDF70;
+            margin-bottom: -5px;
+        }
+
+        .hero__metric-label {
+            font-family: "Inter Display", sans-serif;
+            font-weight: 700;
+            font-size: 10.7px;
+            line-height: 130%;
+            text-align: center;
+            color: #B7B2A6;
+        }
+
+        .landing {
+            background-repeat: no-repeat;
+            background: linear-gradient(178.05deg, #201B0F 0%, #121212 75%), radial-gradient(80% 65% at 65% -10%, rgba(212, 169, 58, 0.31) 0%, rgba(212, 169, 58, 0) 100%);
+            background-size: cover;
+            background-position: top;
+            padding: 34px 16px 60px;
+            text-align: center
+        }
+
+        .tg-section {
+            max-width: 390px;
+            margin: 0 auto;
+            padding: 0 10px;
+            border-top: 1px solid #FFDF702B;
+            padding-top: 32px;
+        }
+
+        .tg-section h2 {
+            text-align: center;
+            font-size: 24px;
+            line-height: 1.25;
+            margin: 0 0 20px;
+            text-wrap: balance
+        }
+
+        .tg-section h2 span {
+            color: var(--gold)
+        }
+
+        .tg-hint {
+            text-align: center;
+            color: var(--muted);
+            font-size: 11.4px;
+            margin: -12px 0 16px
+        }
+
+        .tg-scroll {
+            display: flex;
+            width: 100%;
+            max-width: 390px;
+            gap: 12px;
+            margin: 0 auto 30px;
+            padding: 4px 2px 0;
+            align-items: flex-start;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: thin;
+            scrollbar-color: #ffdf7055 transparent
+        }
+
+        .tg-card {
+            flex: 0 0 257px !important;
+            max-width: 257px;
+            scroll-snap-align: start;
+            margin: 0;
+            border-radius: 16px;
+            overflow: hidden;
+            background: #0e1621;
+            border: 1px solid #2b3b4d;
+            box-shadow: 0 8px 24px #0006
+        }
+
+        .tg-card:nth-child(1),
+        .tg-card:nth-child(2),
+        .tg-card:nth-child(n+3) {
+            flex: 0 0 257px !important;
+            max-width: 257px;
+        }
+
+        .tg-card .tg-bubble,
+        .tg-card:nth-child(1) .tg-bubble,
+        .tg-card:nth-child(2) .tg-bubble,
+        .tg-card:nth-child(3) .tg-bubble,
+        .tg-card:nth-child(4) .tg-bubble,
+        .tg-card:nth-child(5) .tg-bubble {
+            height: 470px
+        }
+
+        .tg-head {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            padding: 9px 12px;
+            background: #17212b;
+            border-bottom: 1px solid #0b121a;
+            font-size: 12px;
+            color: #e9eef3
+        }
+
+        .tg-head svg {
+            flex: 0 0 26px
+        }
+
+        .tg-head b {
+            display: block;
+            font-size: 12px
+        }
+
+        .tg-head small {
+            display: block;
+            font-size: 10px;
+            color: #7f91a4
+        }
+
+        .tg-body {
+            padding: 12px 12px 14px;
+            background: #0e1621 radial-gradient(circle at 20% 10%, #1c2c3d 0, transparent 55%)
+        }
+
+        .tg-bubble {
+            display: block;
+            width: 100%;
+            padding: 0;
+            border: 0;
+            background: #fff;
+            border-radius: 14px 14px 14px 4px;
+            overflow: hidden;
+            cursor: zoom-in;
+            position: relative
+        }
+
+        .tg-bubbles {
+            border: none;
+        }
+
+        .tg-bubble img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: fill;
+            flex-shrink: 0;
+            filter: contrast(1.3) brightness(1.02);
+            object-position: top
+        }
+
+        .tg-card:nth-child(1) .tg-bubble {
+            height: 245px
+        }
+
+        .tg-card:nth-child(2) .tg-bubble {
+            height: 143px
+        }
+
+        .tg-card:nth-child(3) .tg-bubble {
+            height: 116px
+        }
+
+        .tg-card:nth-child(4) .tg-bubble {
+            height: 91px
+        }
+
+        .tg-card:nth-child(5) .tg-bubble {
+            height: 59px
+        }
+
+        .tg-bubble::before,
+        .tg-bubble::after {
+            content: none;
+            display: none
+        }
+
+        .tg-nav {
+            display: flex;
+            justify-content: center;
+            gap: 10px
+        }
+
+        .tg-nav button {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid #ffdf7055;
+            background: #ffffff08;
+            color: var(--gold);
+            font-size: 18px;
+            cursor: pointer
+        }
+
+        .section-enroll {
+            margin-top: 26px
+        }
+
+        .button {
+            display: block;
+            width: 358px;
+            max-width: 100%;
+            border: 1px solid #fff0b8;
+            border-radius: 15px;
+            padding: 17px 12px;
+            background: linear-gradient(180deg, #ffe9a6, #f0c95a 55%, #d4a93a);
+            color: #2a1e06;
+            box-shadow: 0 5px 0 #8a6a1c;
+            font-size: 17px;
+            font-weight: 800;
+            text-align: center
+        }
+
+        .button {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            outline: 2px solid #ffdf7000;
+            outline-offset: 0;
+            animation: cta-breathe 4.8s ease-in-out infinite, cta-ring 1.8s ease-out infinite
+        }
+
+        .button::before {
+            content: "";
+            position: absolute;
+            z-index: 0;
+            inset: -40% auto -40% 0;
+            width: 32%;
+            background: linear-gradient(100deg, #fff0, #fff6 45%, #fff3);
+            transform: translateX(-180%) skewX(-18deg);
+            pointer-events: none;
+            animation: cta-sheen 3.8s ease-in-out infinite
+        }
+
+        .button:hover,
+        .button:active {
+            filter: brightness(1.05);
+            animation: none
+        }
+
+        .button:hover {
+            transform: translateY(-2px)
+        }
+
+        .button:active {
+            transform: translateY(3px)
+        }
+
+        @keyframes cta-breathe {
+
+            0%,
+            42%,
+            100% {
+                transform: scale(1)
+            }
+
+            16% {
+                transform: scale(1.018)
+            }
+
+            28% {
+                transform: scale(1)
+            }
+        }
+
+        @keyframes cta-sheen {
+
+            0%,
+            52% {
+                transform: translateX(-180%) skewX(-18deg)
+            }
+
+            78%,
+            100% {
+                transform: translateX(360%) skewX(-18deg)
+            }
+        }
+
+        @keyframes cta-ring {
+            0% {
+                outline-color: #ffdf70d9;
+                outline-offset: 0
+            }
+
+            80%,
+            100% {
+                outline-color: #ffdf7000;
+                outline-offset: 16px
+            }
+        }
+
+        .tg-nav button {
+            transition: transform .15s, background .15s
+        }
+
+        .tg-nav button:active {
+            transform: scale(.92)
+        }
+
+        .payment {
+            padding-top: 57px;
+        }
+
+        .payment__container {
+            max-width: 358px;
+            width: 100%;
+            background: linear-gradient(134.51deg, #3A2B0A 0%, #191710 100%);
+            border-radius: 22px;
+            margin: 0 auto;
+            border: 1px solid #A48B41;
+            padding: 0 0 15px 16px;
+            position: relative;
+        }
+
+        .payment__content {
+            max-width: 358px;
+            width: 100%;
+            padding: 0 16px 21px;
+        }
+
+        .payment__title {
+            font-family: "Inter Display", sans-serif;
+            font-weight: 700;
+            font-size: clamp(21px, 6.6vw, 25px);
+            line-height: 125%;
+            text-align: start;
+        }
+
+        .payment__title span {
+            color: #FFDF70;
+        }
+
+        .payment__option {
+            font-family: "Inter Tight", sans-serif;
+            font-weight: 500;
+            margin-bottom: -8px;
+            font-size: clamp(14.8px, 4.6vw, 16px);
+            color: #FFFFFF;
+            text-align: start;
+        }
+
+        .payment__price {
+            color: #3DDC84;
+            font-weight: 700;
+        }
+
+        .payment__security {
+            font-family: "Inter Display", sans-serif;
+            font-weight: 700;
+            font-size: 9.2px;
+            line-height: 150%;
+            text-align: center;
+            margin-bottom: 12px;
+            padding-top: 10px;
+            color: #B7B2A6;
+        }
+
+        .payment__offer {
+            font-family: "Inter Tight", sans-serif;
+            font-weight: 500;
+            font-size: 9.5px;
+            line-height: 150%;
+            text-align: center;
+            color: #8F8A7D;
+        }
+
+        .payment__offer-link {
+            color: white;
+        }
+
+        .result {
+            padding-bottom: 40px;
+        }
+
+        .result__container {
+            border-top: 1px solid #FFDF702B;
+            max-width: 390px;
+            margin: 0 auto;
+            padding: 0 10px;
+            position: relative;
+        }
+
+        .result__slider {
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .result__row {
+            margin: 0;
+            padding: 0 0 14px;
+            list-style: none;
+        }
+
+        .result__col {
+            height: auto;
+        }
+
+        .result__video {
+            display: block;
+            width: 100%;
+            height: 470px;
+            margin: 0;
+            border-radius: 14px;
+            object-fit: cover;
+            background: #080808;
+        }
+
+        .result__col span {
+            display: block;
+            width: calc(100% - 24px);
+            margin: 12px 12px 4.48px;
+            padding: 0;
+            font-family: "Inter Display", sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            text-align: left;
+            line-height: 140%;
+            color: #FFDF70;
+        }
+
+        .result__col p {
+            color: #DDD8CA;
+            font-family: "Inter Display", sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            line-height: 140%;
+            text-align: start;
+            margin: 0 12px 12px;
+        }
+
+        .tg-slider {
+            overflow: hidden;
+            width: 100%;
+            max-width: 390px;
+            margin: 0 auto 30px;
+            padding: 4px 2px 0;
+        }
+
+        .tg-slider .tg-scroll {
+            overflow: visible;
+            scroll-snap-type: none;
+            gap: 0;
+            margin: 0;
+            padding: 0;
+            max-width: none;
+        }
+
+        .tg-slider .tg-card,
+        .tg-slider .tg-card:nth-child(n) {
+            flex: 0 0 auto !important;
+            max-width: none !important;
+            width: 257px !important;
+            /* oldingi kenglik; Swiper 'auto' shuni o'qiydi */
+            height: auto;
+        }
+
+        .tg-nav button.swiper-button-disabled {
+            opacity: .35;
+        }
+
+        @media(max-width:760px) {
+            .landing {
+                padding: 12px 0px 40px
+            }
+
+            .tg-card {
+                flex-basis: 78% !important
+            }
+
+            .tg-card:nth-child(1),
+            .tg-card:nth-child(2) {
+                flex-basis: 279px !important
+            }
+
+            .tg-card:nth-child(n+3) {
+                flex-basis: 348px !important
+            }
+        }
+
+        @media(min-width:761px) {
+            .landing {
+                padding: 20px 24px 60px
+            }
+
+            .tg-card,
+            .tg-card:nth-child(n+1) {
+                flex: 0 0 257px !important;
+                max-width: 257px
+            }
+        }
+
+        @media (max-width:365px) {
+            .payment__content {
+                padding: 0 7px 21px;
+            }
+
+            .hero__eyebrow {
+                padding: 0 15px;
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+
+            .button,
+            .button::before,
+            .button:hover,
+            .button:active {
+                animation: none
+            }
+        }
+
+        .certificate-section .tg-card,
+        .certificate-section .tg-card:nth-child(n) {
+            background: transparent;
+            border: 0;
+            border-radius: 0;
+            box-shadow: none;
+            overflow: visible;
+        }
+
+        .certificate-section .tg-bubbles,
+        .certificate-section .tg-bubble {
+            border: 0;
+            border-radius: 0;
+            background: transparent;
+        }
+
+        .tg-lightbox {
+            max-width: calc(100vw - 28px);
+            max-height: calc(100vh - 28px);
+            width: auto;
+            height: auto;
+            margin: auto;
+            padding: 8px;
+            border: 0;
+            border-radius: 12px;
+            background: #111;
+            box-shadow: 0 20px 60px #000c;
+        }
+
+        .tg-lightbox::backdrop {
+            background: #000d;
+        }
+
+        .tg-lightbox img {
+            display: block;
+            max-width: calc(100vw - 44px);
+            max-height: calc(100vh - 44px);
+            width: auto;
+            margin: 0 auto;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .tg-lightbox-close {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            z-index: 2;
+            width: 36px;
+            height: 36px;
+            border: 0;
+            border-radius: 50%;
+            background: #000b;
+            color: #fff;
+            font-size: 26px;
+            line-height: 36px;
+            cursor: pointer;
+        }
     </style>
     <link rel="preload" as="style" href="./css/main.css" onload='this.onload=null,this.rel="stylesheet"'> <noscript>
         <link rel="stylesheet" href="./css/main.css">
@@ -18,7 +738,7 @@
 <body>
     <main class="landing">
         <section class="hero">
-            <div class="hero__container">   
+            <div class="hero__container">
                 <div class="hero__eyebrow">
                     <div class="hero__badge"></div>
                     <p class="hero__greeting">Yangi yilni yangi natijalar bilan kutib olamiz!</p>
@@ -34,14 +754,13 @@
                 <section class="hero">
                     <!-- VIDEO -->
                     <div class="video" id="video-box">
-                        <img src="/praktikum/perf/740cca35c5a3327e_poster.jpg"
+                        <img src="images/video-posters/main-hero.jpg"
                             alt="Husan Mamasaidov — praktikum haqida video" width="854" height="480"
                             fetchpriority="high">
                         <video id="promo-video" muted autoplay loop playsinline preload="metadata"
-                            poster="/praktikum/perf/740cca35c5a3327e_poster.jpg" width="854" height="480"
+                            poster="images/video-posters/main-hero.jpg" width="854" height="480"
                             aria-label="Husan Mamasaidov — praktikum haqida video">
-                            <source src="/praktikum/perf/740cca35c5a3327e_lite.mp4" type="video/mp4">
-                            <source src="/praktikum/perf/740cca35c5a3327e.mp4" type="video/mp4">
+                            <source src="video/main-hero.mp4" type="video/mp4">
                         </video>
                         <p class="video-hook" id="video-hook" aria-hidden="true"></p>
                         <p class="video-sub" id="video-sub" aria-hidden="true"></p>
@@ -68,13 +787,19 @@
                         <span class="joined-dot" aria-hidden="true"></span>
                         <span>Kanalda allaqachon <b id="joined-n">478</b> kishi</span>
                     </p>
-                
+
                     <div style="margin-bottom: -20px;">
-                        <div style="display: flex; align-items: center; gap: 10px; justify-content: center; margin-bottom: -50px;">
-                            <p style="color: #FF7A6B; font-weight: 700; font-size: 16.7px; text-decoration: line-through;">998 000 so‘m</p>
-                            <p style="color: #FF7A6B; font-weight: 700; font-size: 14.6px; text-decoration: line-through; opacity: 0.85;">499 000 so‘m</p>
+                        <div
+                            style="display: flex; align-items: center; gap: 10px; justify-content: center; margin-bottom: -50px;">
+                            <p
+                                style="color: #FF7A6B; font-weight: 700; font-size: 16.7px; text-decoration: line-through;">
+                                998 000 so‘m</p>
+                            <p
+                                style="color: #FF7A6B; font-weight: 700; font-size: 14.6px; text-decoration: line-through; opacity: 0.85;">
+                                499 000 so‘m</p>
                         </div>
-                        <p style="font-weight: 700; font-size: 36px; color: #3DDC84; ">69 000 <span style="font-size: 24px;">so‘m</span></p>
+                        <p style="font-weight: 700; font-size: 36px; color: #3DDC84; ">69 000 <span
+                                style="font-size: 24px;">so‘m</span></p>
                     </div>
                     <!-- TUGMA -->
                     <p class="note">Imtihondagi bitta noto‘g‘ri javobdan ancha arzon</p>
@@ -89,12 +814,14 @@
                         </svg>
                     </a>
 
-                    <p style="margin-top: 15px; margin-bottom: -8px;" class="text">✅ Boshlang‘ich to‘lov chekini adminga yuboring</p>
+                    <p style="margin-top: 15px; margin-bottom: -8px;" class="text">✅ Boshlang‘ich to‘lov chekini adminga
+                        yuboring</p>
                     <p class="text">🔴 To‘liq to‘lovdan so‘ng Yopiq guruhga qo‘shilasiz</p>
 
 
                     <p class="payment__offer" style="margin-top: 18px;">«Joyimni band qilaman» tugmasini bosish orqali
-                        <br> <u class="payment__offer-link">ommaviy ofertaga</u> rozilik bildirasiz.</p>
+                        <br> <u class="payment__offer-link">ommaviy ofertaga</u> rozilik bildirasiz.
+                    </p>
                 </section>
 
                 <div class="hero__metrics">
@@ -130,32 +857,32 @@
                 <div class="swiper result__slider">
                     <ul class="result__row swiper-wrapper">
                         <li class="result__col swiper-slide"> <video class="result__video" controls muted playsinline
-                            preload="none" poster="images/video-posters/result-1.jpg">
+                                preload="none" poster="images/video-posters/result-1.jpg">
                                 <source src="video/IMG_0620.MP4" type="video/mp4">
                             </video> <span>O’qituvchi:</span>
                             <p>«Shu yerda ketgan vaqtimga <br> achinmayman. Raxmat!»</p>
                         </li>
                         <li class="result__col swiper-slide"> <video class="result__video" controls muted playsinline
-                            preload="none" poster="images/video-posters/result-2.jpg">
+                                preload="none" poster="images/video-posters/result-2.jpg">
                                 <source src="video/IMG_0629.MP4" type="video/mp4">
                             </video> <span>O’qituvchi:</span>
                             <p>«Shu yerda ketgan vaqtimga <br> achinmayman. Raxmat!»</p>
                         </li>
                         <li class="result__col swiper-slide"> <video class="result__video" controls muted playsinline
-                            preload="none" poster="images/video-posters/result-3.jpg">
+                                preload="none" poster="images/video-posters/result-3.jpg">
                                 <source src="video/R3.mp4" type="video/mp4">
                             </video> <span>O’qituvchi:</span>
                             <p>«Shu yerda ketgan vaqtimga <br> achinmayman. Raxmat!»</p>
                         </li>
                         <li class="result__col swiper-slide"> <video class="result__video" controls muted playsinline
-                            preload="none" poster="images/video-posters/result-4.jpg">
+                                preload="none" poster="images/video-posters/result-4.jpg">
                                 <source src="video/Intervyu - Ona tili fanidan milliy sertifikat (720p, h264).mp4"
                                     type="video/mp4">
                             </video> <span>O’qituvchi:</span>
                             <p>«Shu yerda ketgan vaqtimga <br> achinmayman. Raxmat!»</p>
                         </li>
                         <li class="result__col swiper-slide"> <video class="result__video" controls muted playsinline
-                            preload="none" poster="images/video-posters/result-5.jpg">
+                                preload="none" poster="images/video-posters/result-5.jpg">
                                 <source src="video/vidssave.com Intervyu 720P.mp4" type="video/mp4">
                             </video> <span>O’qituvchi:</span>
                             <p>«Shu yerda ketgan vaqtimga <br> achinmayman. Raxmat!»</p>
@@ -173,68 +900,68 @@
                         <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
                                 type="button" style="height: 461px; max-width: 279px; width: 100%;"
                                 data-full="images/result/Sertifikat 13_converted.avif"
-                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy" decoding="async"
-                                    src="images/result/Sertifikat 13_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy"
+                                    decoding="async" src="images/result/Sertifikat 13_converted.avif"
                                     alt="O‘quvchi sertifikati 13"></button> </figure>
                         <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
                                 type="button" style="height: 461px; max-width: 279px; width: 100%;"
                                 data-full="images/result/Sertifikat 14_converted.avif"
-                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy" decoding="async"
-                                    src="images/result/Sertifikat 14_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy"
+                                    decoding="async" src="images/result/Sertifikat 14_converted.avif"
                                     alt="O‘quvchi sertifikati 14"></button> </figure>
                         <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
                                 type="button" style="height: 461px; max-width: 279px; width: 100%;"
                                 data-full="images/result/Sertifikat 15_converted.avif"
-                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy" decoding="async"
-                                    src="images/result/Sertifikat 15_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy"
+                                    decoding="async" src="images/result/Sertifikat 15_converted.avif"
                                     alt="O‘quvchi sertifikati 15"></button> </figure>
                         <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
                                 type="button" style="height: 461px; max-width: 279px; width: 100%;"
                                 data-full="images/result/Sertifikat 16_converted.avif"
-                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy" decoding="async"
-                                    src="images/result/Sertifikat 16_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy"
+                                    decoding="async" src="images/result/Sertifikat 16_converted.avif"
                                     alt="O‘quvchi sertifikati 16"></button> </figure>
                         <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
                                 type="button" style="height: 461px; max-width: 279px; width: 100%;"
                                 data-full="images/result/Sertifikat 17_converted.avif"
-                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy" decoding="async"
-                                    src="images/result/Sertifikat 17_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy"
+                                    decoding="async" src="images/result/Sertifikat 17_converted.avif"
                                     alt="O‘quvchi sertifikati 17"></button> </figure>
                         <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
                                 type="button" style="height: 461px; max-width: 279px; width: 100%;"
                                 data-full="images/result/Sertifikat 18_converted.avif"
-                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy" decoding="async"
-                                    src="images/result/Sertifikat 18_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy"
+                                    decoding="async" src="images/result/Sertifikat 18_converted.avif"
                                     alt="O‘quvchi sertifikati 18"></button> </figure>
                         <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
                                 type="button" style="height: 461px; max-width: 279px; width: 100%;"
                                 data-full="images/result/Sertifikat 19_converted.avif"
-                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy" decoding="async"
-                                    src="images/result/Sertifikat 19_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy"
+                                    decoding="async" src="images/result/Sertifikat 19_converted.avif"
                                     alt="O‘quvchi sertifikati 19"></button> </figure>
                         <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
                                 type="button" style="height: 461px; max-width: 279px; width: 100%;"
                                 data-full="images/result/Sertifikat 20_converted.avif"
-                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy" decoding="async"
-                                    src="images/result/Sertifikat 20_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy"
+                                    decoding="async" src="images/result/Sertifikat 20_converted.avif"
                                     alt="O‘quvchi sertifikati 20"></button> </figure>
                         <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
                                 type="button" style="height: 461px; max-width: 279px; width: 100%;"
                                 data-full="images/result/Sertifikat 21_converted.avif"
-                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy" decoding="async"
-                                    src="images/result/Sertifikat 21_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy"
+                                    decoding="async" src="images/result/Sertifikat 21_converted.avif"
                                     alt="O‘quvchi sertifikati 21"></button> </figure>
                         <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
                                 type="button" style="height: 461px; max-width: 279px; width: 100%;"
                                 data-full="images/result/Sertifikat 22_converted.avif"
-                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy" decoding="async"
-                                    src="images/result/Sertifikat 22_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy"
+                                    decoding="async" src="images/result/Sertifikat 22_converted.avif"
                                     alt="O‘quvchi sertifikati 22"></button> </figure>
                         <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
                                 type="button" style="height: 461px; max-width: 279px; width: 100%;"
                                 data-full="images/result/Sertifikat 23_converted.avif"
-                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy" decoding="async"
-                                    src="images/result/Sertifikat 23_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;" loading="lazy"
+                                    decoding="async" src="images/result/Sertifikat 23_converted.avif"
                                     alt="O‘quvchi sertifikati 23"></button> </figure>
                     </div>
                 </div>
@@ -647,7 +1374,8 @@
                     yozilish imkoniyati <br>
                     <span style="color: #FFDF70;">faqat bugun!</span>
                 </p>
-                <div class="section-enroll"><a class="button registerBtn" href="https://thetarget.uz/praktikum/go" id="cta">JOYIMNI
+                <div class="section-enroll"><a class="button registerBtn" href="https://thetarget.uz/praktikum/go"
+                        id="cta">JOYIMNI
                         BAND QILAMAN</a></div>
             </div>
         </section>
@@ -667,8 +1395,8 @@
                             <div><b style="text-align: start;">Telegram</b><small>Qatnashchi fikri</small></div>
                         </div>
                         <div class="tg-body"><button class="tg-bubble" type="button" data-full="images/1.avif"
-                                aria-label="Fikrni kattalashtirish"><img src="images/1.avif" loading="lazy" decoding="async"
-                                    alt="Qatnashchining Telegramdagi fikri 1"></button></div>
+                                aria-label="Fikrni kattalashtirish"><img src="images/1.avif" loading="lazy"
+                                    decoding="async" alt="Qatnashchining Telegramdagi fikri 1"></button></div>
                     </figure>
                     <figure class="tg-card swiper-slide">
                         <div class="tg-head"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
@@ -680,8 +1408,8 @@
                             <div><b style="text-align: start;">Telegram</b><small>Qatnashchi fikri</small></div>
                         </div>
                         <div class="tg-body"><button class="tg-bubble" type="button" data-full="images/2.avif"
-                                aria-label="Fikrni kattalashtirish"><img src="images/2.avif" loading="lazy" decoding="async"
-                                    alt="Qatnashchining Telegramdagi fikri 2"></button></div>
+                                aria-label="Fikrni kattalashtirish"><img src="images/2.avif" loading="lazy"
+                                    decoding="async" alt="Qatnashchining Telegramdagi fikri 2"></button></div>
                     </figure>
                     <figure class="tg-card swiper-slide">
                         <div class="tg-head"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
@@ -693,8 +1421,8 @@
                             <div><b style="text-align: start;">Telegram</b><small>Qatnashchi fikri</small></div>
                         </div>
                         <div class="tg-body"><button class="tg-bubble" type="button" data-full="images/3.avif"
-                                aria-label="Fikrni kattalashtirish"><img src="images/3.avif" loading="lazy" decoding="async"
-                                    alt="Qatnashchining Telegramdagi fikri 3"></button></div>
+                                aria-label="Fikrni kattalashtirish"><img src="images/3.avif" loading="lazy"
+                                    decoding="async" alt="Qatnashchining Telegramdagi fikri 3"></button></div>
                     </figure>
                     <figure class="tg-card swiper-slide">
                         <div class="tg-head"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
@@ -706,8 +1434,8 @@
                             <div><b style="text-align: start;">Telegram</b><small>Qatnashchi fikri</small></div>
                         </div>
                         <div class="tg-body"><button class="tg-bubble" type="button" data-full="images/4.avif"
-                                aria-label="Fikrni kattalashtirish"><img src="images/4.avif" loading="lazy" decoding="async"
-                                    alt="Qatnashchining Telegramdagi fikri 4"></button></div>
+                                aria-label="Fikrni kattalashtirish"><img src="images/4.avif" loading="lazy"
+                                    decoding="async" alt="Qatnashchining Telegramdagi fikri 4"></button></div>
                     </figure>
                     <figure class="tg-card swiper-slide">
                         <div class="tg-head"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
@@ -719,14 +1447,15 @@
                             <div><b style="text-align: start;">Telegram</b><small>Qatnashchi fikri</small></div>
                         </div>
                         <div class="tg-body"><button class="tg-bubble" type="button" data-full="images/5.avif"
-                                aria-label="Fikrni kattalashtirish"><img src="images/5.avif" loading="lazy" decoding="async"
-                                    alt="Qatnashchining Telegramdagi fikri 5"></button></div>
+                                aria-label="Fikrni kattalashtirish"><img src="images/5.avif" loading="lazy"
+                                    decoding="async" alt="Qatnashchining Telegramdagi fikri 5"></button></div>
                     </figure>
                 </div>
             </div>
             <div class="tg-nav"><button type="button" data-dir="-1" aria-label="Oldingi fikr">←</button><button
                     type="button" data-dir="1" aria-label="Keyingi fikr">→</button></div>
-            <div class="section-enroll"><a class="button registerBtn" href="https://thetarget.uz/praktikum/go" id="cta">JOYIMNI BAND
+            <div class="section-enroll"><a class="button registerBtn" href="https://thetarget.uz/praktikum/go"
+                    id="cta">JOYIMNI BAND
                     QILAMAN</a></div>
         </section>
         <section class="payment">
@@ -762,6 +1491,22 @@
                 <p class="payment__offer">«Joyimni band qilaman» tugmasini bosish orqali <br> <u
                         class="payment__offer-link">ommaviy ofertaga</u> rozilik bildirasiz.</p>
             </div>
+            </div>
+        </section>
+
+        <section class="">
+            <div class="boxx">
+                <h2
+                    style="color: #D1EEFF; font-family: 'Inter Display', sans-serif;font-weight: 700;font-size: 26px;line-height: 125%;letter-spacing: -0.6px; margin-bottom: 24px;">
+                    Sizga to’lov masalasi <br> bo’yicha yordam kerak <br> bo’lsa, Telegramdan <br> adminga yozing</h2>
+                <button class="btn" onclick="window.location.href='https://t.me/msertifikat_admin'">
+                    <a href="@msertifikat_admin">ADMINGA YOZISH</a>
+                </button>
+                <p style="color: #9DD1E4;" class="payment__security"><span class="payment__security-icon">✓</span>
+                    Ma’lumotlaringiz
+                    xavfsizligi kafolatlanadi</p>
+                <p class="payment__offer" style="color: #52BAE0;">«Joyimni band qilaman» tugmasini bosish orqali <br> <u
+                        style="color: #9DD1E4;" class="payment__offer-link">ommaviy ofertaga</u> rozilik bildirasiz.</p>
             </div>
         </section>
     </main>
