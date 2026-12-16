@@ -1,5 +1,5 @@
 const SHEET_URL =
-  "https://script.google.com/macros/s/AKfycbz7YqxMBmESYYaejPN35hxSYGZxVFg0U2P_bmJ9TDRTtaPXfZBNVHp3LU9SFJUsliCj/exec";
+  "https://script.google.com/macros/s/AKfycbyJ-MYRp4BKSFpN4eGAVQ53fPQszGLYath2Su-deYhnTJoCXrTZ8Qb3H0hOdS8MViCn/exec";
 
 async function sendFormData() {
   const raw = localStorage.getItem("formData");
