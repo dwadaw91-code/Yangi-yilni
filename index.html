@@ -1,0 +1,1624 @@
+<!doctype html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Yangi yilni– yangi natijalar bilan kutib olamiz!</title>
+    <style>
+        :root {
+            --ink: #f6f1df;
+            --gold: #ffdf70;
+            --muted: #b7b2a6;
+            --bg: #121212
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            background: radial-gradient(ellipse 80% 65% at 65% -10%, #d4a93a4f, transparent), linear-gradient(175deg, #201b0f, #121212 75%);
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+            -webkit-font-smoothing: antialiased
+        }
+
+        html,
+        body {
+            overflow-x: hidden;
+        }
+
+        button,
+        a {
+            font: inherit
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        .hero {
+            padding-bottom: 20px;
+        }
+
+        .hero__container {
+            max-width: 390px;
+            margin: 0 auto;
+            padding: 0 10px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero__eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            justify-content: center;
+            max-width: 358px;
+            width: 100%;
+            border-radius: 30px;
+            padding: 0 30px;
+            background-color: #FFFFFF12;
+            border: 1px solid #FFFFFF2E;
+        }
+
+        .hero__badge {
+            width: 9px;
+            height: 9px;
+            border-radius: 4.5px;
+            background-color: #FF4545;
+        }
+
+        .hero__greeting {
+            font-family: "Inter Tight", sans-serif;
+            font-weight: 500;
+            font-size: clamp(11.3px, 3.2vw, 14px);
+            line-height: 145%;
+            text-align: center;
+            color: #F6F1DF;
+        }
+
+        .hero__title {
+            font-family: "Inter Display", sans-serif;
+            font-weight: 700;
+            font-size: clamp(18.5px, 5.7vw, 24px);
+            line-height: 32.01px;
+            text-align: center;
+            text-transform: uppercase;
+            color: #F6F1DF;
+            margin-bottom: -0px;
+        }
+
+        .hero__description {
+            margin-bottom: 0px;
+            font-family: "Inter Tight", sans-serif;
+            font-weight: 500;
+            font-size: clamp(11px, 3.5vw, 13.3px);
+            line-height: 145%;
+            text-align: center;
+            color: #DDD8CA;
+        }
+
+        .hero__stats {
+            font-family: "Inter Tight", sans-serif;
+            font-weight: 600;
+            font-size: clamp(11px, 3.5vw, 12px);
+            line-height: 140%;
+            text-align: center;
+            color: #FFDF70;
+            margin-bottom: 21px;
+        }
+
+        .hero__metrics {
+            width: 100%;
+            max-width: 358px;
+            margin: 0 auto
+        }
+
+        .hero__metrics-list {
+            display: grid !important;
+            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+            grid-template-rows: repeat(2, 68px) !important;
+            justify-content: center !important;
+            align-content: center !important;
+            align-items: stretch !important;
+            gap: 8px !important;
+            width: 358px !important;
+            max-width: 100% !important;
+            margin: 0 auto 18px !important;
+            padding: 0 !important;
+            list-style: none !important
+        }
+
+        .hero__metric {
+            min-width: 0;
+            max-width: none;
+            width: 100%;
+            height: 68px !important;
+            background-color: #FFFFFF08;
+            border-radius: 14px;
+            border: 1px solid #FFDF7040;
+            list-style: none;
+            display: flex;
+            padding: 6px 8px;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            justify-self: stretch
+        }
+
+        .hero__metric-value {
+            font-family: "Inter Display", sans-serif;
+            font-weight: 700;
+            font-size: 20px;
+            line-height: 114%;
+            text-align: center;
+            color: #FFDF70;
+            margin-bottom: -5px;
+        }
+
+        .hero__metric-label {
+            font-family: "Inter Display", sans-serif;
+            font-weight: 700;
+            font-size: 10.7px;
+            line-height: 130%;
+            text-align: center;
+            color: #B7B2A6;
+        }
+
+        .landing {
+            background-repeat: no-repeat;
+            background: linear-gradient(178.05deg, #201B0F 0%, #121212 75%),
+                radial-gradient(80% 65% at 65% -10%, rgba(212, 169, 58, 0.31) 0%, rgba(212, 169, 58, 0) 100%);
+            background-size: cover;
+            background-position: top;
+            padding: 34px 16px 60px;
+            text-align: center
+        }
+
+        .tg-section {
+            max-width: 390px;
+            margin: 0 auto;
+            padding: 0 10px;
+            border-top: 1px solid #FFDF702B;
+            padding-top: 32px;
+        }
+
+        .tg-section h2 {
+            text-align: center;
+            font-size: 24px;
+            line-height: 1.25;
+            margin: 0 0 20px;
+            text-wrap: balance
+        }
+
+        .tg-section h2 span {
+            color: var(--gold)
+        }
+
+        .tg-hint {
+            text-align: center;
+            color: var(--muted);
+            font-size: 11.4px;
+            margin: -12px 0 16px
+        }
+
+        .tg-scroll {
+            display: flex;
+            width: 100%;
+            max-width: 390px;
+            gap: 12px;
+            margin: 0 auto 30px;
+            padding: 4px 2px 0;
+            align-items: flex-start;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: thin;
+            scrollbar-color: #ffdf7055 transparent
+        }
+
+        .tg-card {
+            flex: 0 0 257px !important;
+            max-width: 257px;
+            scroll-snap-align: start;
+            margin: 0;
+            border-radius: 16px;
+            overflow: hidden;
+            background: #0e1621;
+            border: 1px solid #2b3b4d;
+            box-shadow: 0 8px 24px #0006
+        }
+
+        .tg-card:nth-child(1),
+        .tg-card:nth-child(2),
+        .tg-card:nth-child(n+3) {
+            flex: 0 0 257px !important;
+            max-width: 257px;
+        }
+
+        .tg-card .tg-bubble,
+        .tg-card:nth-child(1) .tg-bubble,
+        .tg-card:nth-child(2) .tg-bubble,
+        .tg-card:nth-child(3) .tg-bubble,
+        .tg-card:nth-child(4) .tg-bubble,
+        .tg-card:nth-child(5) .tg-bubble {
+            height: 470px
+        }
+
+        .tg-head {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            padding: 9px 12px;
+            background: #17212b;
+            border-bottom: 1px solid #0b121a;
+            font-size: 12px;
+            color: #e9eef3
+        }
+
+        .tg-head svg {
+            flex: 0 0 26px
+        }
+
+        .tg-head b {
+            display: block;
+            font-size: 12px
+        }
+
+        .tg-head small {
+            display: block;
+            font-size: 10px;
+            color: #7f91a4
+        }
+
+        .tg-body {
+            padding: 12px 12px 14px;
+            background: #0e1621 radial-gradient(circle at 20% 10%, #1c2c3d 0, transparent 55%)
+        }
+
+        .tg-bubble {
+            display: block;
+            width: 100%;
+            padding: 0;
+            border: 0;
+            background: #fff;
+            border-radius: 14px 14px 14px 4px;
+            overflow: hidden;
+            cursor: zoom-in;
+            position: relative
+        }
+
+        .tg-bubbles {
+            border: none;
+        }
+
+        .tg-bubble img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: fill;
+            object-position: top
+        }
+
+        .tg-card:nth-child(1) .tg-bubble {
+            height: 245px
+        }
+
+        .tg-card:nth-child(2) .tg-bubble {
+            height: 143px
+        }
+
+        .tg-card:nth-child(3) .tg-bubble {
+            height: 116px
+        }
+
+        .tg-card:nth-child(4) .tg-bubble {
+            height: 91px
+        }
+
+        .tg-card:nth-child(5) .tg-bubble {
+            height: 59px
+        }
+
+        .tg-bubble::before,
+        .tg-bubble::after {
+            content: none;
+            display: none
+        }
+
+        .tg-nav {
+            display: flex;
+            justify-content: center;
+            gap: 10px
+        }
+
+        .tg-nav button {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid #ffdf7055;
+            background: #ffffff08;
+            color: var(--gold);
+            font-size: 18px;
+            cursor: pointer
+        }
+
+        .section-enroll {
+            margin-top: 26px
+        }
+
+        .button {
+            display: block;
+            width: 358px;
+            max-width: 100%;
+            border: 1px solid #fff0b8;
+            border-radius: 15px;
+            padding: 17px 12px;
+            background: linear-gradient(180deg, #ffe9a6, #f0c95a 55%, #d4a93a);
+            color: #2a1e06;
+            box-shadow: 0 5px 0 #8a6a1c;
+            font-size: 17px;
+            font-weight: 800;
+            text-align: center
+        }
+
+        .button {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            outline: 2px solid #ffdf7000;
+            outline-offset: 0;
+            animation: cta-breathe 4.8s ease-in-out infinite, cta-ring 1.8s ease-out infinite
+        }
+
+        .button::before {
+            content: "";
+            position: absolute;
+            z-index: 0;
+            inset: -40% auto -40% 0;
+            width: 32%;
+            background: linear-gradient(100deg, #fff0, #fff6 45%, #fff3);
+            transform: translateX(-180%) skewX(-18deg);
+            pointer-events: none;
+            animation: cta-sheen 3.8s ease-in-out infinite
+        }
+
+        .button:hover,
+        .button:active {
+            filter: brightness(1.05);
+            animation: none
+        }
+
+        .button:hover {
+            transform: translateY(-2px)
+        }
+
+        .button:active {
+            transform: translateY(3px)
+        }
+
+        @keyframes cta-breathe {
+
+            0%,
+            42%,
+            100% {
+                transform: scale(1)
+            }
+
+            16% {
+                transform: scale(1.018)
+            }
+
+            28% {
+                transform: scale(1)
+            }
+        }
+
+        @keyframes cta-sheen {
+
+            0%,
+            52% {
+                transform: translateX(-180%) skewX(-18deg)
+            }
+
+            78%,
+            100% {
+                transform: translateX(360%) skewX(-18deg)
+            }
+        }
+
+        @keyframes cta-ring {
+            0% {
+                outline-color: #ffdf70d9;
+                outline-offset: 0
+            }
+
+            80%,
+            100% {
+                outline-color: #ffdf7000;
+                outline-offset: 16px
+            }
+        }
+
+        .tg-nav button {
+            transition: transform .15s, background .15s
+        }
+
+        .tg-nav button:active {
+            transform: scale(.92)
+        }
+
+        .payment {
+            padding-top: 57px;
+        }
+
+        .payment__container {
+            max-width: 358px;
+            width: 100%;
+            background: linear-gradient(134.51deg, #3A2B0A 0%, #191710 100%);
+            border-radius: 22px;
+            margin: 0 auto;
+            border: 1px solid #A48B41;
+            padding: 0 0 15px 16px;
+            position: relative;
+        }
+
+        .payment__content {
+            max-width: 358px;
+            width: 100%;
+            padding: 0 16px 21px;
+        }
+
+        .payment__title {
+            font-family: "Inter Display", sans-serif;
+            font-weight: 700;
+            font-size: clamp(21px, 6.6vw, 25px);
+            line-height: 125%;
+            text-align: start;
+        }
+
+        .payment__title span {
+            color: #FFDF70;
+        }
+
+        .payment__option {
+            font-family: "Inter Tight", sans-serif;
+            font-weight: 500;
+            margin-bottom: -8px;
+            font-size: clamp(14.8px, 4.6vw, 16px);
+            color: #FFFFFF;
+            text-align: start;
+        }
+
+        .payment__price {
+            color: #3DDC84;
+            font-weight: 700;
+        }
+
+        .payment__security {
+            font-family: "Inter Display", sans-serif;
+            font-weight: 700;
+            font-size: 9.2px;
+            line-height: 150%;
+            text-align: center;
+            margin-bottom: 12px;
+            padding-top: 10px;
+            color: #B7B2A6;
+        }
+
+
+        .payment__offer {
+            font-family: "Inter Tight", sans-serif;
+            font-weight: 500;
+            font-size: 9.5px;
+            line-height: 150%;
+            text-align: center;
+            color: #8F8A7D;
+        }
+
+        .payment__offer-link {
+            color: white;
+        }
+
+
+        .result {
+            padding-bottom: 40px;
+        }
+
+        .result__container {
+            border-top: 1px solid #FFDF702B;
+            max-width: 390px;
+            margin: 0 auto;
+            padding: 0 10px;
+            position: relative;
+        }
+
+        .result__slider {
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .result__row {
+            margin: 0;
+            padding: 0 0 14px;
+            list-style: none;
+        }
+
+        .result__col {
+            height: auto;
+        }
+
+        .result__video {
+            display: block;
+            width: 100%;
+            height: 470px;
+            margin: 0;
+            border-radius: 14px;
+            object-fit: cover;
+            background: #080808;
+        }
+
+        .result__col span {
+            display: block;
+            width: calc(100% - 24px);
+            margin: 12px 12px 4.48px;
+            padding: 0;
+            font-family: "Inter Display", sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            text-align: left;
+            line-height: 140%;
+            color: #FFDF70;
+        }
+
+        .result__col p {
+            color: #DDD8CA;
+            font-family: "Inter Display", sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            line-height: 140%;
+            text-align: start;
+            margin: 0 12px 12px;
+        }
+
+
+
+        .tg-slider {
+            overflow: hidden;
+            width: 100%;
+            max-width: 390px;
+            margin: 0 auto 30px;
+            padding: 4px 2px 0;
+        }
+
+        .tg-slider .tg-scroll {
+            overflow: visible;
+            scroll-snap-type: none;
+            gap: 0;
+            margin: 0;
+            padding: 0;
+            max-width: none;
+        }
+
+        .tg-slider .tg-card,
+        .tg-slider .tg-card:nth-child(n) {
+            flex: 0 0 auto !important;
+            max-width: none !important;
+            width: 257px !important;
+            /* oldingi kenglik; Swiper 'auto' shuni o'qiydi */
+            height: auto;
+        }
+
+        .tg-nav button.swiper-button-disabled {
+            opacity: .35;
+        }
+
+        @media(max-width:760px) {
+            .landing {
+                padding: 12px 0px 40px
+            }
+
+            .tg-card {
+                flex-basis: 78% !important
+            }
+
+            .tg-card:nth-child(1),
+            .tg-card:nth-child(2) {
+                flex-basis: 279px !important
+            }
+
+            .tg-card:nth-child(n+3) {
+                flex-basis: 348px !important
+            }
+        }
+
+        @media(min-width:761px) {
+            .landing {
+                padding: 20px 24px 60px
+            }
+
+            .tg-card,
+            .tg-card:nth-child(n+1) {
+                flex: 0 0 257px !important;
+                max-width: 257px
+            }
+        }
+
+        @media (max-width:365px) {
+            .payment__content {
+                padding: 0 7px 21px;
+            }
+
+            .hero__eyebrow {
+                padding: 0 15px;
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+
+            .button,
+            .button::before,
+            .button:hover,
+            .button:active {
+                animation: none
+            }
+        }
+
+        .certificate-section .tg-card,
+        .certificate-section .tg-card:nth-child(n) {
+            background: transparent;
+            border: 0;
+            border-radius: 0;
+            box-shadow: none;
+            overflow: visible;
+        }
+
+        .certificate-section .tg-bubbles,
+        .certificate-section .tg-bubble {
+            border: 0;
+            border-radius: 0;
+            background: transparent;
+        }
+
+        .tg-lightbox {
+            max-width: calc(100vw - 28px);
+            max-height: calc(100vh - 28px);
+            width: auto;
+            height: auto;
+            margin: auto;
+            padding: 8px;
+            border: 0;
+            border-radius: 12px;
+            background: #111;
+            box-shadow: 0 20px 60px #000c;
+        }
+
+        .tg-lightbox::backdrop {
+            background: #000d;
+        }
+
+        .tg-lightbox img {
+            display: block;
+            max-width: calc(100vw - 44px);
+            max-height: calc(100vh - 44px);
+            width: auto;
+            margin: 0 auto;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .tg-lightbox-close {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            z-index: 2;
+            width: 36px;
+            height: 36px;
+            border: 0;
+            border-radius: 50%;
+            background: #000b;
+            color: #fff;
+            font-size: 26px;
+            line-height: 36px;
+            cursor: pointer;
+        }
+    </style>
+    <link rel="preload" as="style" href="./css/main.css" onload='this.onload=null,this.rel="stylesheet"'> <noscript>
+        <link rel="stylesheet" href="./css/main.css">
+    </noscript>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
+</head>
+
+<body>
+    <main class="landing">
+        <section class="hero">
+            <div class="hero__container">   
+                <div class="hero__eyebrow">
+                    <div class="hero__badge"></div>
+                    <p class="hero__greeting">Yangi yilni– yangi natijalar bilan kutib olamiz!</p>
+                </div>
+
+                <h1 class="hero__title">2027-yilda 100% lik  natija <br> qilib, maqsadlar qatorini <br>
+                    o'chirmoqchimisiz?</h1>
+                <p class="hero__description">Unday bo'lsa, Jaloliddin Baxtiyorovichning ona tili milliy <br> sertifikat
+                    kursi aynan siz uchun!</p>
+
+                <p class="hero__stats">8 yillik tajriba | 17.500 dan ziyod natijaga ega expert</p>
+
+                <section class="hero">
+                    <!-- VIDEO -->
+                    <div class="video" id="video-box">
+                        <img src="/praktikum/perf/740cca35c5a3327e_poster.jpg"
+                            alt="Husan Mamasaidov — praktikum haqida video" width="854" height="480"
+                            fetchpriority="high">
+                        <video id="promo-video" muted autoplay loop playsinline preload="metadata"
+                            poster="/praktikum/perf/740cca35c5a3327e_poster.jpg" width="854" height="480"
+                            aria-label="Husan Mamasaidov — praktikum haqida video">
+                            <source src="/praktikum/perf/740cca35c5a3327e_lite.mp4" type="video/mp4">
+                            <source src="/praktikum/perf/740cca35c5a3327e.mp4" type="video/mp4">
+                        </video>
+                        <p class="video-hook" id="video-hook" aria-hidden="true"></p>
+                        <p class="video-sub" id="video-sub" aria-hidden="true"></p>
+                        <button class="video-sound" id="video-sound" type="button"
+                            aria-label="Ovozni yoqing — ustoz gapiryapti">
+                            <span class="vs-pill"><span aria-hidden="true">🔊</span><span>Bosing — ustoz
+                                    gapiryapti</span></span>
+                        </button>
+                    </div>
+
+                    <!-- TAYMER -->
+                    <div class="timer" id="timer">
+                        <div class="timer-label">Boshlanishiga qoldi</div>
+                        <div class="timer-grid" aria-live="off">
+                            <div class="timer-cell"><b data-u="d">00</b><small>kun</small></div>
+                            <div class="timer-cell"><b data-u="h">00</b><small>soat</small></div>
+                            <div class="timer-cell"><b data-u="m">00</b><small>daqiqa</small></div>
+                            <div class="timer-cell"><b data-u="s">00</b><small>soniya</small></div>
+                        </div>
+                    </div>
+
+
+                    <p class="joined">
+                        <span class="joined-dot" aria-hidden="true"></span>
+                        <span>Kanalda allaqachon <b id="joined-n">478</b> kishi</span>
+                    </p>
+                
+                    <div style="margin-bottom: -20px;">
+                        <div style="display: flex; align-items: center; gap: 10px; justify-content: center; margin-bottom: -50px;">
+                            <p style="color: #FF7A6B; font-weight: 700; font-size: 16.7px; text-decoration: line-through;">998 000 so‘m</p>
+                            <p style="color: #FF7A6B; font-weight: 700; font-size: 14.6px; text-decoration: line-through; opacity: 0.85;">499 000 so‘m</p>
+                        </div>
+                        <p style="font-weight: 700; font-size: 36px; color: #3DDC84; ">69 000 <span style="font-size: 24px;">so‘m</span></p>
+                    </div>
+                    <!-- TUGMA -->
+                    <p class="note">Imtihondagi bitta noto‘g‘ri javobdan ancha arzon</p>
+                    <div class="arrows" aria-hidden="true"><i></i><i></i><i></i></div>
+                    <a class="button registerBtn" href="/praktikum/go" data-telegram>
+                        <span>JOYIMNI BAND QILAMAN</span>
+                        <svg class="hand" viewBox="0 0 64 72" aria-hidden="true" focusable="false">
+                            <path
+                                d="M25 37V10c0-8 11-8 11 0v20c0-7 10-7 10 0v4c0-7 10-6 10 1v15c0 7-4 13-8 18H26L8 49c-6-7 2-14 8-8l9 8Z"
+                                fill="#fffdf2" stroke="#18382b" stroke-width="5" stroke-linejoin="round"
+                                stroke-linecap="round" />
+                        </svg>
+                    </a>
+
+                    <p style="margin-top: 15px; margin-bottom: -8px;" class="text">✅ Boshlang‘ich to‘lov chekini adminga yuboring</p>
+                    <p class="text">🔴 To‘liq to‘lovdan so‘ng Yopiq guruhga qo‘shilasiz</p>
+
+
+                    <p class="payment__offer" style="margin-top: 18px;">«Joyimni band qilaman» tugmasini bosish orqali
+                        <br> <u class="payment__offer-link">ommaviy ofertaga</u> rozilik bildirasiz.</p>
+                </section>
+
+                <div class="hero__metrics">
+                    <ul class="hero__metrics-list">
+                        <li class="hero__metric">
+                            <span class="hero__metric-value">8 yil</span>
+                            <p class="hero__metric-label">tijorat tajribasi</p>
+                        </li>
+                        <li class="hero__metric">
+                            <span class="hero__metric-value">40 kun</span>
+                            <p class="hero__metric-label">har kuni reja bilan</p>
+                        </li>
+                        <li class="hero__metric">
+                            <span class="hero__metric-value">17,500 ta</span>
+                            <p class="hero__metric-label">qatnashchi</p>
+                        </li>
+                        <li class="hero__metric">
+                            <span class="hero__metric-value">100 000+</span>
+                            <p class="hero__metric-label">auditoriya</p>
+                        </li>
+                    </ul>
+                    <div class="section-enroll"><a class="button registerBtn" href="https://thetarget.uz/praktikum/go"
+                            id="cta">JOYIMNI
+                            BAND QILAMAN</a></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="result">
+            <div class="result__container">
+                <h2 class="reviews-title">Qatnashchilar <span style="color: #FFDF70;">natijalari</span></h2>
+                <p class="tg-hint">Bitiruvchilarning video fikrlari · surib ko‘ring →</p>
+                <div class="swiper result__slider">
+                    <ul class="result__row swiper-wrapper">
+                        <li class="result__col swiper-slide"> <video class="result__video" controls muted playsinline
+                                preload="metadata">
+                                <source src="video/IMG_0620.MP4" type="video/mp4">
+                            </video> <span>O’qituvchi:</span>
+                            <p>«Shu yerda ketgan vaqtimga <br> achinmayman. Raxmat!»</p>
+                        </li>
+                        <li class="result__col swiper-slide"> <video class="result__video" controls muted playsinline
+                                preload="metadata">
+                                <source src="video/IMG_0629.MP4" type="video/mp4">
+                            </video> <span>O’qituvchi:</span>
+                            <p>«Shu yerda ketgan vaqtimga <br> achinmayman. Raxmat!»</p>
+                        </li>
+                        <li class="result__col swiper-slide"> <video class="result__video" controls muted playsinline
+                                preload="metadata">
+                                <source src="video/R3.mp4" type="video/mp4">
+                            </video> <span>O’qituvchi:</span>
+                            <p>«Shu yerda ketgan vaqtimga <br> achinmayman. Raxmat!»</p>
+                        </li>
+                        <li class="result__col swiper-slide"> <video class="result__video" controls muted playsinline
+                                preload="metadata">
+                                <source src="video/Intervyu - Ona tili fanidan milliy sertifikat (720p, h264).mp4"
+                                    type="video/mp4">
+                            </video> <span>O’qituvchi:</span>
+                            <p>«Shu yerda ketgan vaqtimga <br> achinmayman. Raxmat!»</p>
+                        </li>
+                        <li class="result__col swiper-slide"> <video class="result__video" controls muted playsinline
+                                preload="metadata">
+                                <source src="video/vidssave.com Intervyu 720P.mp4" type="video/mp4">
+                            </video> <span>O’qituvchi:</span>
+                            <p>«Shu yerda ketgan vaqtimga <br> achinmayman. Raxmat!»</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="tg-section certificate-section">
+            <div class="">
+                <h2 id="reviews-title">O’quvchilar <span>natijalari</span></h2>
+                <p class="tg-hint">Milliy sertifikat natijalari · surib ko‘ring →</p>
+                <div class="swiper tg-slider">
+                    <div class="tg-scroll swiper-wrapper" id="certificate-scroll">
+                        <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
+                                type="button" style="height: 461px; max-width: 279px; width: 100%;"
+                                data-full="images/result/Sertifikat 13_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;"
+                                    src="images/result/Sertifikat 13_converted.avif"
+                                    alt="O‘quvchi sertifikati 13"></button> </figure>
+                        <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
+                                type="button" style="height: 461px; max-width: 279px; width: 100%;"
+                                data-full="images/result/Sertifikat 14_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;"
+                                    src="images/result/Sertifikat 14_converted.avif"
+                                    alt="O‘quvchi sertifikati 14"></button> </figure>
+                        <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
+                                type="button" style="height: 461px; max-width: 279px; width: 100%;"
+                                data-full="images/result/Sertifikat 15_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;"
+                                    src="images/result/Sertifikat 15_converted.avif"
+                                    alt="O‘quvchi sertifikati 15"></button> </figure>
+                        <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
+                                type="button" style="height: 461px; max-width: 279px; width: 100%;"
+                                data-full="images/result/Sertifikat 16_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;"
+                                    src="images/result/Sertifikat 16_converted.avif"
+                                    alt="O‘quvchi sertifikati 16"></button> </figure>
+                        <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
+                                type="button" style="height: 461px; max-width: 279px; width: 100%;"
+                                data-full="images/result/Sertifikat 17_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;"
+                                    src="images/result/Sertifikat 17_converted.avif"
+                                    alt="O‘quvchi sertifikati 17"></button> </figure>
+                        <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
+                                type="button" style="height: 461px; max-width: 279px; width: 100%;"
+                                data-full="images/result/Sertifikat 18_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;"
+                                    src="images/result/Sertifikat 18_converted.avif"
+                                    alt="O‘quvchi sertifikati 18"></button> </figure>
+                        <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
+                                type="button" style="height: 461px; max-width: 279px; width: 100%;"
+                                data-full="images/result/Sertifikat 19_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;"
+                                    src="images/result/Sertifikat 19_converted.avif"
+                                    alt="O‘quvchi sertifikati 19"></button> </figure>
+                        <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
+                                type="button" style="height: 461px; max-width: 279px; width: 100%;"
+                                data-full="images/result/Sertifikat 20_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;"
+                                    src="images/result/Sertifikat 20_converted.avif"
+                                    alt="O‘quvchi sertifikati 20"></button> </figure>
+                        <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
+                                type="button" style="height: 461px; max-width: 279px; width: 100%;"
+                                data-full="images/result/Sertifikat 21_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;"
+                                    src="images/result/Sertifikat 21_converted.avif"
+                                    alt="O‘quvchi sertifikati 21"></button> </figure>
+                        <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
+                                type="button" style="height: 461px; max-width: 279px; width: 100%;"
+                                data-full="images/result/Sertifikat 22_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;"
+                                    src="images/result/Sertifikat 22_converted.avif"
+                                    alt="O‘quvchi sertifikati 22"></button> </figure>
+                        <figure style="border: none;" class="tg-card swiper-slide"> <button class="tg-bubbles tg-bubble"
+                                type="button" style="height: 461px; max-width: 279px; width: 100%;"
+                                data-full="images/result/Sertifikat 23_converted.avif"
+                                aria-label="Sertifikatni kattalashtirish"><img style="object-fit: cover;"
+                                    src="images/result/Sertifikat 23_converted.avif"
+                                    alt="O‘quvchi sertifikati 23"></button> </figure>
+                    </div>
+                </div>
+                <div class="tg-nav" style="margin-bottom: 80px;"><button type="button" data-dir="-1"
+                        aria-label="Oldingi sertifikat">←</button><button type="button" data-dir="1"
+                        aria-label="Keyingi sertifikat">→</button></div>
+            </div>
+        </section>
+
+        <section class="teachers">
+            <div class="teachers__container">
+                <h2 id="reviews-title">Bu muammolar sizga <br>
+                    <span style="color: #FFDF70;">tanishmi?</span>
+                </h2>
+                <p class="tg-hint">Ustozlar, abituriyentlar va talabalar duch keladigan og‘riqlar</p>
+                <div class="">
+                    <ul class="teachers__row">
+                        <span>Ustozlardagi og‘riq</span>
+                        <li>
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                <rect width="26" height="26" rx="8" fill="#EF4444" fill-opacity="0.14" />
+                                <use xlink:href="#image0_2403_712" transform="translate(7.5 7.27) scale(0.06875)" />
+                                <defs>
+                                    <image id="image0_2403_712" width="160" height="160" preserveAspectRatio="none"
+                                        xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAANfklEQVR4nO3dz28c5R3H8feY3bUdk7TZtAFSlaAiVRYRpolUFVkc0orGJUsD9NJD/gAkDhxoQLE3UKp4bQQpBw5I/AE59AKGklBE1faEWlUkYBQUVWplg+KEFBxKWDve3Xh62Hnsx+Nd7+zu/Hi+s89H8iVOdsaeV77P83125lmHCFM7fPh+crmDrKycyrzzTi3KY9mEm9pDD2Xo7z9GpfK3zNmzf4/iGC7QF8ULA9QOHRrGdV+jUpnGdU9GdRybiOK6J71r91rt0KHhKA7hEBHA6tjYMNnsaffSpRH3/Hkol4/XCoVSFMeyCT+1QqFEuXzcPX8e99KlEbLZ09WxsUgQhp7q2NhwtVD4oLp/v1vJ5dwKuJVdu9zqwYNu1SI0PtVCoVQ9eNCt7NpVv3a5nFvdv9+tFgofGI9Qx1dV+Lyvaj5vERoeha+az2+8dhIQboXPIjQ/zfCJQBgEn0VoblrhMxqhwlfR53ytvixCY7I252uBb+0rl3MrISJ0ujr5sbFhMpnT7sLCAffCBahUgh84n8cZGYGhoansmTPFbs7DprNU693uhDs7i7u4GPwf5nI4+/bh7NlzjlrtaPbddy92eg4dA+wG31ryefoswkSi8K3OzkI7+FRCQtjROmAo+AAWF1mdnYVyecIOx/Gla3wAlQruhQu4CwsHyGQ6XidsG2Bo+FQswlgTCj6VEBC2BTB0fCqLi7gWYeTR53xd41PpEmFggBUfPjcsfF5WbSWMNHrlWw0LnxfXh7DSBsJATYgfX2iVr9EJad1xzjYmoaTSabfbbnyNSS5AY9ISYJz41qJ1xxZhd6mEOecLkjYRbjkEJ4IPNjQmFTscd5zY8cGmOWGr4bgpQIWPuPGpaI2JRdh+KlE0HIEPXkdIAIQNh+DEKl+j2OG47SRS+RolwHC8CeCKVvlWk8bnRW9M+i3CLbMSV8MRNLkcffv2gYew34dwA8AVkyqfLxZh6xiHT8VXCXWEa3NAk/EBuNqccMXOCTfFWHywqTFZ0eaEDkD18OHhVccxFp8eWwk3x2h8erRK2Oe6R7Nnz1503AceGGX79lfdy5fvW/nkE6PxqViE6xGDTyWXo/+ee3DuuOMjrl9/wnlr584J+vpK9379NXdVq9yg/rxmVzcKxhEPodPDCFcKhZKb1FJLm1GmBoC5bJaPd+yA1dWiMw63LkPxTjj+K2AvrCE0PXolHOgxhDeEVT6Fbx54HfgUXhiEkgNQBGcFSntg3CI0P9LxLcB0PxRL4PYBlMAdhOICTL/u/cUBBAzDbOyOb/RAd5wGfIMePvX9tTwLzrJXCR8D7sJWQpMiFd8c8Abr+E5qpDYVOT9CfTg2viJqjUnaEN4Q2nDM0xwfNDGlEN4huBKmCaGOT2Llu9wEHzS5G+akNye8DNNveC8kbU7opmROmGZ8sMXtWGlAKL0xkT7na4UPWtyQqiOcQV53fFNwJVSV76YwfPPADMHwqX/XMv45obR1QnU/4aCQOeGydj+fNHxBK5/+bwPlxBbdsenRGxPTES4LnfP5u93JgDQCP5Y5qS1Wv4G84Vg1JssGD8e9hg/afDA9DQgxFOGy0IajG3zqddqOPhw/iqx1QvWMiUnDsap8iT/DETB6tztD5/jUa3UUP0Jpc0LVmGxLGOGS4IZjhu7wqdfrOCe07vhRZFVCvTFJCuGS0DnfHBuXWjrFB11+TIOaE16B6TeROSd0y+WJpQTmhFLxzQNvAldCwAchfE7IJLgDgherVWMSJ8IlwQ3HDPXKNxACPvXaoeQEODegdLvA4Zh8nltimhMqfDeFNhxXQsSnXj+0+OeE0hqTqBHq+KRWvjCGXf8xQk1ReGMSFUKp+ObYiK8U8qUM/bPiSsIbk5sRzAml4vM3HGHjg4g+rLAkvDEJE+FSoTApFd8M6w1HFPjU8SJL0WtMpM4J+7pcJ1wqFCbdcrkobZF5jnrlixqfOmak0RE+gjyEak441CbCcr3yFaVWvisx4FPHjTxF3xJN2hFKxTfH+pwvDnwQ4Sem61FzwivC54TlAHNCi6+9xAIQegOhVHx6txsnPnUOsUb6cKwaE/9wXBbacMQ952t0HrFHX6wW25hs2zZ169mzRYBvDh+eZGlJbOWLapE56LkkkgnplfDee+nbvft5gNWrV59f/fhjcfhmWK98Uwn96hOdgklHmBkdBaD2/vsWXxfnlGhEI9y2DQB3aSnhM2kdE/Gp80o8OsJHkHUDg4Q0W2pJGh8YAhA2I5RUCU1Os6UWE/BBjOuArTKlrRNKu4vG1JiODwwCCBZhmJGADwwDCBZhGJGCDwy+rvqc8Ai2MQkaveF4C7PxgcEAoY5w2TYmgdPsTmZT8YHhAAHGbXccKM2G3WnDf1XGzQH9mbZzwpaRig8EAASLcKtIxgdCAIJF2CjS8YHA6zfu6457dU6o49O7XUn4QFAFVNEr4Vv0ZiVMCz4QCBB6G2Ga8IFQgNCbCNOGDwQDhN5CmEZ8IBwgrCO87CGcA/q974m+Ml7Uz9DP5h0LpOODFBWLce1tuzR1x40q32BK8EGKAAIcT9kSTbNh9wW5P9KmpAogbEZ4J7CCvCvmUB92PyW9+CCFAAGe8hDe5iH8AVBN+qTaTBb4D3V8n3v4Xk4ZPoBM0icQRbwLNfF8Nlubr1ZPfB8cBzlXz6H+H2YeXDebnXy1Wn0u6XOKKuK74K3y+Oioe//evawCq9QBSvhS53v/3r08Pjoq5f9NR0ktwKUjRyZ3ZLPPDSwvOxLnGQ4wsLzs7Mhmn1s6csS4z7YLKxKvTct85W0UJGWvlq2i9qJxhoamvm3IZ9uFmdRVwDThg/Wt4dxyeeIrAz/ls9ukCuBXwvbnCxp9f8K0IUwNQFX5arOzrKYIn8rq4iK1FFbCVMwBdXxpqnyN4uTzZFI0JxRfAXsJH9SH4zRVQtEAew2fSpoQigWoGo5ew6eiEEpvTEQC7NXK508aKqG4JuSaxbcpemOyU1hjIqoCWnyNo1fCa8IqoRiAFt/WkYpQBECLL1gkIjQeoMXXXqQhNBqgxddZJCE0tgte1O5qSeN7u3GkT7uVK29od2wkwEVb+UKLvkRjIkLjhmCLL9zow/GigcOxUQAtvmhiMkJjAErEl0HOY4WmIjQCoDR8DvXndr/xvrIYOpn2xUSEif/eJOLrp75dxp+8P/sF9W1ApOzAYFJjkijARWG30au9Wj4F3gYuwe8Avge/fZj6NiBS9qLpMwRhYgCl4punju9zmH4FJgCehKnbYPxhZG2IpCEs5c+cOZHIOSRxUMn4zrC+V4v6/gAUP4fpM8jaJFN70Km4WChMJnEOsQOUjk/tUvWiVuRe1HZqtQjbS6wA04hPxSLsLLEBTDM+FYuw/cQCsBfwqViE7SXy34tEfGpnUtXtBsWn5xltk0y1RCNlnTDO7jhSgF96j05WBC0yq3W+P1LHN9gBPpVnvI3Tb4PxXyJrndDJ58mNjMDQUGlXhAgjA/ilwMrnX+cbgOJLXXp52lcJpa4TRoUwkjmgZHz6Ol+3+ABe8uaE0tcJv4xoThg6QOn4roSIT+WllDQmUSAMFaDF1zwWYeOEBtDiax2LcHNCAWjxBY9FuDFdA7T42o9FuJ6ufmaJ+NQic1L49KglmtthvIDcxepulmg6BviFt8hcFYRPLTKbgE+lEUJJ64RZb7H6Ox0i7AjgF8IrX5jrfGFEX6yWXAk7Qdj2HFAivgHgM8zEB5sXqz9D5pzwiw7mhG0BlIrPf2OBSfhUdIRvUz/nXkAYGKDFF316EWEggBZffOk1hC0BWnzxp5cQbgnQ4ksuvYKwKUCLL/n0AsKGAC0+c5J2hJsAWnzmJc0INwC0+MxNWhGuAbT4zE8aETo3Hnxw6Obg4MTK9esTKxafiPgfdJJ2A0P/yAj927dP3bK8POWcu/vu42Qy09+9epXctWvUkj7DFul1fCpSEWaAys6d/Hf3bqjVxp1nYfQbeHUE7nuQ+sWtJHySzWLxbYw0hDnq5/dnYBY+uhWecACehGHg9I/gwM8xE6HF1zhSECp87wEfwjng6CtwsQ/gFbiYhaMfwrn3vL+YS+pMG8Tiax4JjYkfX9bDB77zfAqGa4ZVQosvWEythH58GTj6socPfOuAL8PFjEGV0OILHhMrYSt80OCdEFMQWnztxySEQfBBk/eCk0Zo8XUeExAGxQdb3A2TFEKLr/skibAdfNDifsC4EVp84SUJhO3igwB3RMeF0OILP3Ei7AQfBHwmJGqEFl90iQNhp/igjafiokJo8UWfKBF2gw/afC44bIQWX3yJAmG3+KCDnRHCQmjxxZ8wEYaBDzrcnq1bhBZfcgkDYVj4oIv9ATtFaPEln24QhokPutygsl2EFp856QRh2PgghB1SgyK0+MxLOwijwAch7RHdCqHFZ26CIIwKH4S4S/5WCC0+s9MIYb/3vSjxQQTvyvhvav0W8G/M3RzSZj3+nVrvBv5HdPggovemFcIfw4EfAn8BFiw+EVEI98D4z4B/Af+MCB9EeHPEb2DYgT9kYGQFXsjAhMUnI0+DU4Opfjheg1kXfv37CPABOC7RKTwGP6nBTzNw6hTGP3Jso+UYZGpwLAN/PQX/iOo4/wffG9uqF4TM3gAAAABJRU5ErkJggg==" />
+                                </defs>
+                            </svg>
+
+                            <p>Ish soati teng, lekin oylik ikki <br> barobar kam</p>
+                        </li>
+                        <li>
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                <rect width="26" height="26" rx="8" fill="#EF4444" fill-opacity="0.14" />
+                                <use xlink:href="#image0_2403_712" transform="translate(7.5 7.27) scale(0.06875)" />
+                                <defs>
+                                    <image id="image0_2403_712" width="160" height="160" preserveAspectRatio="none"
+                                        xlink:href="data:image/png;base64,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" />
+                                </defs>
+                            </svg>
+
+                            <p>Nimadan boshlashni bilmaslik, <br> bilimlarni qaytarish</p>
+                        </li>
+                        <li>
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                <rect width="26" height="26" rx="8" fill="#EF4444" fill-opacity="0.14" />
+                                <use xlink:href="#image0_2403_712" transform="translate(7.5 7.27) scale(0.06875)" />
+                                <defs>
+                                    <image id="image0_2403_712" width="160" height="160" preserveAspectRatio="none"
+                                        xlink:href="data:image/png;base64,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" />
+                                </defs>
+                            </svg>
+
+                            <p>Oila, ish, farzandlardan ortib <br> o‘qishdagi qiyinchiliklar</p>
+                        </li>
+                        <li>
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                <rect width="26" height="26" rx="8" fill="#EF4444" fill-opacity="0.14" />
+                                <use xlink:href="#image0_2403_712" transform="translate(7.5 7.27) scale(0.06875)" />
+                                <defs>
+                                    <image id="image0_2403_712" width="160" height="160" preserveAspectRatio="none"
+                                        xlink:href="data:image/png;base64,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" />
+                                </defs>
+                            </svg>
+
+                            <p>Ishonchli kurs topa olmaslik</p>
+                        </li>
+                        <li>
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                <rect width="26" height="26" rx="8" fill="#EF4444" fill-opacity="0.14" />
+                                <use xlink:href="#image0_2403_712" transform="translate(7.5 7.27) scale(0.06875)" />
+                                <defs>
+                                    <image id="image0_2403_712" width="160" height="160" preserveAspectRatio="none"
+                                        xlink:href="data:image/png;base64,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" />
+                                </defs>
+                            </svg>
+
+                            <p>Aniq yo‘l xaritaning yo‘qligi</p>
+                        </li>
+                    </ul>
+
+                    <ul class="teachers__row">
+                        <span>Abituriyentlardagi og‘riq</span>
+                        <li>
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                <rect width="26" height="26" rx="8" fill="#EF4444" fill-opacity="0.14" />
+                                <use xlink:href="#image0_2403_712" transform="translate(7.5 7.27) scale(0.06875)" />
+                                <defs>
+                                    <image id="image0_2403_712" width="160" height="160" preserveAspectRatio="none"
+                                        xlink:href="data:image/png;base64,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" />
+                                </defs>
+                            </svg>
+
+                            <p>Vaqt yetishmasligi, oz muddat qolishi</p>
+                        </li>
+                        <li>
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                <rect width="26" height="26" rx="8" fill="#EF4444" fill-opacity="0.14" />
+                                <use xlink:href="#image0_2403_712" transform="translate(7.5 7.27) scale(0.06875)" />
+                                <defs>
+                                    <image id="image0_2403_712" width="160" height="160" preserveAspectRatio="none"
+                                        xlink:href="data:image/png;base64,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" />
+                                </defs>
+                            </svg>
+
+                            <p>Milliy sertifikatsiz o‘qishga kirish <br> ehtimoli pasayishi</p>
+                        </li>
+                        <li>
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                <rect width="26" height="26" rx="8" fill="#EF4444" fill-opacity="0.14" />
+                                <use xlink:href="#image0_2403_712" transform="translate(7.5 7.27) scale(0.06875)" />
+                                <defs>
+                                    <image id="image0_2403_712" width="160" height="160" preserveAspectRatio="none"
+                                        xlink:href="data:image/png;base64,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" />
+                                </defs>
+                            </svg>
+
+                            <p>Noto‘g‘ri tayyorlanib umr yo‘qotish</p>
+                        </li>
+                        <li>
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                <rect width="26" height="26" rx="8" fill="#EF4444" fill-opacity="0.14" />
+                                <use xlink:href="#image0_2403_712" transform="translate(7.5 7.27) scale(0.06875)" />
+                                <defs>
+                                    <image id="image0_2403_712" width="160" height="160" preserveAspectRatio="none"
+                                        xlink:href="data:image/png;base64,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" />
+                                </defs>
+                            </svg>
+
+                            <p>O‘qishga boshqalar kiradi, u qolib ketadi</p>
+                        </li>
+
+                    </ul>
+
+                    <ul class="teachers__row">
+                        <span>Talabalardagi og‘riq</span>
+                        <li>
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                <rect width="26" height="26" rx="8" fill="#EF4444" fill-opacity="0.14" />
+                                <use xlink:href="#image0_2403_712" transform="translate(7.5 7.27) scale(0.06875)" />
+                                <defs>
+                                    <image id="image0_2403_712" width="160" height="160" preserveAspectRatio="none"
+                                        xlink:href="data:image/png;base64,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" />
+                                </defs>
+                            </svg>
+
+                            <p>Bilimi orqali ishlab, moliyaviy <br> mustaqil bo‘lish istagi</p>
+                        </li>
+                        <li>
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                <rect width="26" height="26" rx="8" fill="#EF4444" fill-opacity="0.14" />
+                                <use xlink:href="#image0_2403_712" transform="translate(7.5 7.27) scale(0.06875)" />
+                                <defs>
+                                    <image id="image0_2403_712" width="160" height="160" preserveAspectRatio="none"
+                                        xlink:href="data:image/png;base64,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" />
+                                </defs>
+                            </svg>
+
+                            <p>Offline o‘qish qiyinligi</p>
+                        </li>
+                        <li>
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                <rect width="26" height="26" rx="8" fill="#EF4444" fill-opacity="0.14" />
+                                <use xlink:href="#image0_2403_712" transform="translate(7.5 7.27) scale(0.06875)" />
+                                <defs>
+                                    <image id="image0_2403_712" width="160" height="160" preserveAspectRatio="none"
+                                        xlink:href="data:image/png;base64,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" />
+                                </defs>
+                            </svg>
+
+                            <p>Sertifikatsiz hech qaysi ish <br> qabul qilmaydi</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="solution">
+            <div class="solution__container">
+                <h2 id="reviews-title">Bizning <span style="color: #FFDF70;">yechimlar</span></h2>
+
+                <ul class="solution__ul">
+                    <li>
+                        <span>✅</span>
+                        <p>Vaqtingizni tejaymiz</p>
+                    </li>
+                    <li>
+                        <span>✅</span>
+                        <p>Kafolatli kurs taklif qilamiz</p>
+                    </li>
+                    <li>
+                        <span>✅</span>
+                        <p>Sifatli va tez muddatda o‘rganasiz</p>
+                    </li>
+                    <li>
+                        <span>✅</span>
+                        <p>Avtomobil sohibi bo‘lishingiz mumkin</p>
+                    </li>
+                </ul>
+
+                <div class="solution__info">
+                    <p>“Orzuni amalga oshirish uchun bir soniya <br> qilingan qaror yetarli.”</p>
+                    <span>Siz uchun o‘sha kun — bugun.</span>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="plan">
+            <div class="solution__container">
+                <h2 id="reviews-title" style="margin-bottom: 26px;">Real <span style="color: #FFDF70;">amaliy
+                        reja</span></h2>
+                <p class="tg-hint">0 dan A+ gacha</p>
+
+                <ul class="plan__row">
+                    <li>
+                        <span>✅</span>
+                        <p>1. Grammatika (savol-javob)</p>
+                    </li>
+                    <li>
+                        <span>✅</span>
+                        <p>2. Matn bilan ishlash (badiiy va ilmiy)</p>
+                    </li>
+                    <li>
+                        <span>✅</span>
+                        <p>3. G‘azal tahlil qilish</p>
+                    </li>
+                    <li>
+                        <span>✅</span>
+                        <p>4. Esse yozish (to‘liq)</p>
+                    </li>
+                    <li>
+                        <span>✅</span>
+                        <p>5. Adabiyot nazariyasi</p>
+                    </li>
+                    <li>
+                        <span>✅</span>
+                        <p>6. Har bir savol bilan alohida ishlash</p>
+                    </li>
+                    <li>
+                        <span>✅</span>
+                        <p>7. Badiiy asarlar</p>
+                    </li>
+                    <li>
+                        <span>✅</span>
+                        <p>8. She’riy san’atlar</p>
+                    </li>
+                    <li style="margin-bottom: -10px;">
+                        <span>✅</span>
+                        <p>9. Ehtimoliy testlar</p>
+                    </li>
+                    <li>
+                        <span>✅</span>
+                        <p style="padding-right: 21px; line-height: 140%;">10. Aniqlikda ishlovchi <span
+                                style="color: #3DDC84;">ESSE tekshiruvchi bot</span></p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="curator">
+            <div class="solution__container">
+                <h2 id="reviews-title" style="margin-bottom: 10px;">O‘zingizning <br> <span
+                        style="color: #FFDF70;">shaxsiy kuratoringiz</span></h2>
+
+                <ul class="curator__row">
+                    <li>
+                        <img src="./images/teacher/1.avif" loading="lazy" decoding="async" width="72" height="72"
+                            alt="teacher">
+                        <p>Jaloliddin</p>
+                        <span>ustoz</span>
+                    </li>
+                    <li>
+                        <img src="./images/teacher/2.avif" loading="lazy" decoding="async" width="72" height="72"
+                            alt="teacher">
+                        <p>Sitora</p>
+                        <span>ustoz</span>
+                    </li>
+                    <li>
+                        <img src="./images/teacher/3.avif" loading="lazy" decoding="async" width="72" height="72"
+                            alt="teacher">
+                        <p>Muxlisa</p>
+                        <span>ustoz</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+
+        <section class="expensive">
+            <div class="solution__container">
+                <h2 id="reviews-title" style="margin-bottom: 10px;">1 haftada jami <br> <span style="color: #FFDF70;">21
+                        mahal dars</span></h2>
+
+                <div class="expensive__box">
+                    <ul class="expensive__row">
+                        <li class="expensive__col">
+                            <p>Jaloliddin ustoz</p>
+                            <span>9 mahal</span>
+                        </li>
+
+                        <li class="expensive__card">
+                            <p>Seshanba</p>
+                            <p style="color: #B7B2A6;">2 mahal</p>
+                        </li>
+                        <li class="expensive__card">
+                            <p>Chorshanba</p>
+                            <p style="color: #B7B2A6;">2 mahal</p>
+                        </li>
+                        <li class="expensive__card">
+                            <p>Payshanba</p>
+                            <p style="color: #B7B2A6;">2 mahal</p>
+                        </li>
+                        <li class="expensive__card">
+                            <p>Juma</p>
+                            <p style="color: #B7B2A6;">2 mahal</p>
+                        </li>
+                        <li class="expensive__card">
+                            <p>Shanba</p>
+                            <p style="color: #B7B2A6;">1 mahal</p>
+                        </li>
+                    </ul>
+
+                    <ul class="expensive__row">
+                        <li class="expensive__col">
+                            <p>Sitora ustoz</p>
+                            <span>6 mahal</span>
+                        </li>
+
+                        <li class="expensive__card">
+                            <p>Dushanba</p>
+                            <p style="color: #B7B2A6;">1 mahal</p>
+                        </li>
+                        <li class="expensive__card">
+                            <p>Seshanba</p>
+                            <p style="color: #B7B2A6;">1 mahal</p>
+                        </li>
+                        <li class="expensive__card">
+                            <p>Payshanba</p>
+                            <p style="color: #B7B2A6;">1 mahal</p>
+                        </li>
+                        <li class="expensive__card">
+                            <p>Juma</p>
+                            <p style="color: #B7B2A6;">1 mahal</p>
+                        </li>
+                        <li class="expensive__card">
+                            <p>Shanba</p>
+                            <p style="color: #B7B2A6;">1 mahal</p>
+                        </li>
+                        <li class="expensive__card">
+                            <p>Yakshanba</p>
+                            <p style="color: #B7B2A6;">1 mahal</p>
+                        </li>
+                    </ul>
+
+                    <ul class="expensive__row">
+                        <li class="expensive__col">
+                            <p>Muxlisa ustoz</p>
+                            <span>4 mahal</span>
+                        </li>
+
+                        <li class="expensive__card">
+                            <p>Dushanba</p>
+                            <p style="color: #B7B2A6;">1 mahal</p>
+                        </li>
+                        <li class="expensive__card">
+                            <p>Chorshanba</p>
+                            <p style="color: #B7B2A6;">1 mahal</p>
+                        </li>
+                        <li class="expensive__card">
+                            <p>Shanba</p>
+                            <p style="color: #B7B2A6;">1 mahal</p>
+                        </li>
+                        <li class="expensive__card">
+                            <p>Yakshanba</p>
+                            <p style="color: #B7B2A6;">1 mahal</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="userResult">
+            <div class="solution__container">
+                <h2 id="reviews-title" style="margin-bottom: 16px;">Nega bizning o‘quvchilar<br> <span
+                        style="color: #FFDF70;">100% natija qiladi?</span></h2>
+
+                <div class="userResult__info">
+                    <h3>TOP 100+</h3>
+                    <p>ESSE tekshiruvchi Top 100 ga ortiq ekspertlar <br> bizning kursimizni tamomlagan</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="infoM">
+            <div class="solution__container">
+                <p class="infoM__text">Shunchalik imkoniyat va <br> kafolatlangan kursimizga katta <br> chegirmada
+                    yozilish imkoniyati <br>
+                    <span style="color: #FFDF70;">faqat bugun!</span>
+                </p>
+                <div class="section-enroll"><a class="button registerBtn" href="https://thetarget.uz/praktikum/go" id="cta">JOYIMNI
+                        BAND QILAMAN</a></div>
+            </div>
+        </section>
+
+        <section class="tg-section" aria-labelledby="reviews-title">
+            <h2 id="reviews-title">Oldingi qatnashchilar <br> <span>nima deyishdi?</span></h2>
+            <p class="tg-hint">Haqiqiy Telegram xabarlari · surib ko‘ring →</p>
+            <div class="swiper tg-slider">
+                <div class="tg-scroll swiper-wrapper" id="tg-scroll" tabindex="0">
+                    <figure class="tg-card swiper-slide">
+                        <div class="tg-head"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="12" fill="#2aabee" />
+                                <path
+                                    d="M5.4 11.8 16.9 7.4c.5-.2 1 .1.8.9l-2 9.3c-.1.6-.5.8-1.1.5l-3-2.2-1.4 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5.1c.2-.2 0-.3-.4-.1l-6.9 4.4-3-.9c-.6-.2-.7-.6.2-1Z"
+                                    fill="#fff" />
+                            </svg>
+                            <div><b>Telegram</b><small>Qatnashchi fikri</small></div>
+                        </div>
+                        <div class="tg-body"><button class="tg-bubble" type="button" data-full="images/1.avif"
+                                aria-label="Fikrni kattalashtirish"><img src="images/1.avif"
+                                    alt="Qatnashchining Telegramdagi fikri 1"></button></div>
+                    </figure>
+                    <figure class="tg-card swiper-slide">
+                        <div class="tg-head"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="12" fill="#2aabee" />
+                                <path
+                                    d="M5.4 11.8 16.9 7.4c.5-.2 1 .1.8.9l-2 9.3c-.1.6-.5.8-1.1.5l-3-2.2-1.4 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5.1c.2-.2 0-.3-.4-.1l-6.9 4.4-3-.9c-.6-.2-.7-.6.2-1Z"
+                                    fill="#fff" />
+                            </svg>
+                            <div><b>Telegram</b><small>Qatnashchi fikri</small></div>
+                        </div>
+                        <div class="tg-body"><button class="tg-bubble" type="button" data-full="images/2.avif"
+                                aria-label="Fikrni kattalashtirish"><img src="images/2.avif"
+                                    alt="Qatnashchining Telegramdagi fikri 2"></button></div>
+                    </figure>
+                    <figure class="tg-card swiper-slide">
+                        <div class="tg-head"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="12" fill="#2aabee" />
+                                <path
+                                    d="M5.4 11.8 16.9 7.4c.5-.2 1 .1.8.9l-2 9.3c-.1.6-.5.8-1.1.5l-3-2.2-1.4 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5.1c.2-.2 0-.3-.4-.1l-6.9 4.4-3-.9c-.6-.2-.7-.6.2-1Z"
+                                    fill="#fff" />
+                            </svg>
+                            <div><b>Telegram</b><small>Qatnashchi fikri</small></div>
+                        </div>
+                        <div class="tg-body"><button class="tg-bubble" type="button" data-full="images/3.avif"
+                                aria-label="Fikrni kattalashtirish"><img src="images/3.avif"
+                                    alt="Qatnashchining Telegramdagi fikri 3"></button></div>
+                    </figure>
+                    <figure class="tg-card swiper-slide">
+                        <div class="tg-head"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="12" fill="#2aabee" />
+                                <path
+                                    d="M5.4 11.8 16.9 7.4c.5-.2 1 .1.8.9l-2 9.3c-.1.6-.5.8-1.1.5l-3-2.2-1.4 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5.1c.2-.2 0-.3-.4-.1l-6.9 4.4-3-.9c-.6-.2-.7-.6.2-1Z"
+                                    fill="#fff" />
+                            </svg>
+                            <div><b>Telegram</b><small>Qatnashchi fikri</small></div>
+                        </div>
+                        <div class="tg-body"><button class="tg-bubble" type="button" data-full="images/4.avif"
+                                aria-label="Fikrni kattalashtirish"><img src="images/4.avif"
+                                    alt="Qatnashchining Telegramdagi fikri 4"></button></div>
+                    </figure>
+                    <figure class="tg-card swiper-slide">
+                        <div class="tg-head"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="12" fill="#2aabee" />
+                                <path
+                                    d="M5.4 11.8 16.9 7.4c.5-.2 1 .1.8.9l-2 9.3c-.1.6-.5.8-1.1.5l-3-2.2-1.4 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5.1c.2-.2 0-.3-.4-.1l-6.9 4.4-3-.9c-.6-.2-.7-.6.2-1Z"
+                                    fill="#fff" />
+                            </svg>
+                            <div><b>Telegram</b><small>Qatnashchi fikri</small></div>
+                        </div>
+                        <div class="tg-body"><button class="tg-bubble" type="button" data-full="images/5.avif"
+                                aria-label="Fikrni kattalashtirish"><img src="images/5.avif"
+                                    alt="Qatnashchining Telegramdagi fikri 5"></button></div>
+                    </figure>
+                </div>
+            </div>
+            <div class="tg-nav"><button type="button" data-dir="-1" aria-label="Oldingi fikr">←</button><button
+                    type="button" data-dir="1" aria-label="Keyingi fikr">→</button></div>
+            <div class="section-enroll"><a class="button registerBtn" href="https://thetarget.uz/praktikum/go" id="cta">JOYIMNI BAND
+                    QILAMAN</a></div>
+        </section>
+        <section class="payment">
+            <div class="payment__container">
+                <h2 class="payment__title">Bir martalik to'lov va <br><span>imtihongacha tayyorgarlik:</span></h2>
+
+                <p class="payment__option">Milliy sertifikat – <span class="payment__price">499,000 so’m</span></p>
+                <p class="payment__option">Attestatsiya – <span class="payment__price">599,000 so’m</span></p>
+                <p class="payment__option">Boshlang'ach milliy – <span class="payment__price">499,000 so’m</span>
+                </p>
+                <p style="margin-bottom: 28px;" class="payment__option">Boshlang'ich attestatsiya – <span
+                        class="payment__price">599,000
+                        so’m</span></p>
+
+                <h3
+                    style="border-top: 1px solid #A07E00; padding-top: 18px; font-size: 22px; max-width: 313px; margin-bottom: 60px; text-align: start;">
+                    Hoziroq <span style="color: #3DDC84;">69,000 so'm</span> bilan <br> joyingizni band qiling.</h3>
+                <svg style="position: absolute; top: 290px; left: 246px;" width="46" height="47" viewBox="0 0 46 47"
+                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M12.8655 1.00003L12.8655 3.29705e-05L12.8655 3.25993e-05L12.8655 1.00003ZM37.8653 26L36.8653 26L36.8653 26L37.8653 26ZM6.97286e-08 0.999916L-9.33622e-06 1.99992L12.8655 2.00003L12.8655 1.00003L12.8655 3.25993e-05L9.50248e-06 -8.40833e-05L6.97286e-08 0.999916ZM37.8653 26L36.8653 26L36.8653 45.1185L37.8653 45.1185L38.8653 45.1185L38.8653 26L37.8653 26ZM12.8655 1.00003L12.8655 2.00003C26.1203 2.00015 36.8653 12.7453 36.8653 26L37.8653 26L38.8653 26C38.8653 11.6407 27.2248 0.000165498 12.8655 3.29705e-05L12.8655 1.00003ZM37.1582 45.8256C37.5487 46.2162 38.1819 46.2162 38.5724 45.8256L44.9364 39.4617C45.3269 39.0711 45.3269 38.438 44.9364 38.0475C44.5458 37.6569 43.9127 37.6569 43.5221 38.0475L37.8653 43.7043L32.2084 38.0475C31.8179 37.6569 31.1848 37.6569 30.7942 38.0475C30.4037 38.438 30.4037 39.0711 30.7942 39.4617L37.1582 45.8256Z"
+                        fill="white" />
+                </svg>
+
+
+                <div class="payment__action section-enroll"><a class="button payment__button registerBtn"
+                        style="max-width: 326px; width: 100%; font-size: 18px;"
+                        href="https://thetarget.uz/praktikum/go">JOYIMNI
+                        BAND QILAMAN</a></div>
+
+                <p class="payment__security"><span class="payment__security-icon">✓</span> Ma’lumotlaringiz
+                    xavfsizligi kafolatlanadi</p>
+                <p class="payment__offer">«Joyimni band qilaman» tugmasini bosish orqali <br> <u
+                        class="payment__offer-link">ommaviy ofertaga</u> rozilik bildirasiz.</p>
+            </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="registrationModal" class="homeModal registration-modal" style="display: none">
+        <div class="homeModalOverlay registration-modal__overlay"></div>
+        <div class="homeFormContainer registration-modal__container">
+            <button class="closeButton registration-modal__close" id="closeModalBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 12 12" fill="none">
+                    <path d="M1 11L11 1M1 1.00001L11 11" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" />
+                </svg>
+            </button>
+            <div class="homeFormTop registration-modal__header">
+                <h1 class="homeFormTopTitle registration-modal__title">
+                    Ro'yxatdan o'tish uchun ma'lumotlaringizni kiriting!
+                </h1>
+            </div>
+            <form id="registrationForm" class="registration-form" name="contact-form">
+
+                <div class="HomeFormRow registration-form__row">
+                    <label class="HomeFormRowLabel registration-form__label" for="name">Ismingiz:</label>
+                    <input class="HomeFormRowInput registration-form__input" type="text" id="name" name="name"
+                        placeholder="Ismingizni kiriting" autocomplete="name" />
+                    <p class="homeFormErrorText registration-form__error" id="nameError" style="display: none">
+                        ❌ Ismingizni kiriting!
+                    </p>
+                </div>
+
+
+                <div class="HomeFormRow registration-form__row">
+                    <label class="HomeFormRowLabel registration-form__label" for="phone">Telefon raqamingiz:</label>
+
+                    <div class="phone-input-container registration-form__phone">
+
+                        <button type="button" class="selected-country registration-form__country-button"
+                            id="selectedCountry">
+                            <span class="selected-flag registration-form__country-flag"
+                                id="selectedCountryFlag">🇺🇿</span>
+
+                            <svg id="dropdownIcon" xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                            <span class="selected-code registration-form__country-code"
+                                id="selectedCountryCodeText">+998</span>
+                        </button>
+
+
+                        <div class="country-dropdown registration-form__country-dropdown" id="countryDropdown"
+                            style="display:none"></div>
+
+
+                        <div class="phone-field registration-form__phone-field">
+                            <input
+                                class="HomeFormRowInput phone-input registration-form__input registration-form__input--phone"
+                                type="tel" id="phone" name="phone" inputmode="numeric" placeholder="00 0000 00 00"
+                                autocomplete="tel"
+                                style="border: none; background-color: transparent;padding-left: 5px;" />
+                        </div>
+                    </div>
+
+                    <p class="homeFormErrorText registration-form__error" id="phoneError" style="display:none">
+                        ❌ Telefon raqam mos emas!
+                    </p>
+                </div>
+
+
+                <button type="submit" class="HomeFormBtn registration-form__submit" id="submitBtn">
+                    DAVOM ETISH
+                </button>
+            </form>
+
+        </div>
+    </div>
+
+    <script defer src="/js/phoneFormatter.js"></script>
+    <script defer src="/js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
+    <script defer> /* 1) Lightbox (rasmni kattalashtirish) */ const box = document.createElement('dialog'); box.className = 'tg-lightbox'; box.innerHTML = '<button class="tg-lightbox-close" type="button" aria-label="Yopish">×</button><img alt="Fikr">'; document.body.appendChild(box); const img = box.querySelector('img'); box.onclick = () => box.close(); document.querySelectorAll('.tg-bubble').forEach(b => b.onclick = () => { const sourceImg = b.querySelector('img'); const certificateSection = b.closest('.certificate-section') || b.closest('section')?.querySelector('h2')?.textContent.includes('natijalari') && b.closest('section'); img.src = certificateSection && sourceImg ? (sourceImg.currentSrc || sourceImg.src) : (b.dataset.full || sourceImg?.src); img.alt = sourceImg?.alt || 'Rasm'; typeof box.showModal === 'function' ? box.showModal() : window.open(img.src, '_blank'); }); /* 2) UTM va tugma havolasi */ const q = new URLSearchParams(location.search), s = new URLSearchParams({ lv: 'dek1' });['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid'].forEach(k => { if (q.get(k)) s.set(k, q.get(k)) }); document.querySelectorAll('.button').forEach(a => { a.href = 'https://thetarget.uz/praktikum/go?' + s; }); /* 3) Natijalar (video) slayderi */ document.querySelectorAll('.result__slider').forEach(el => { new Swiper(el, { slidesPerView: 1.25, spaceBetween: 12, grabCursor: true, on: { slideChange() { el.querySelectorAll('.result__video').forEach(v => v.pause()); } } }); }); /* 4) Telegram fikrlari slayderi */ document.querySelectorAll('.tg-slider').forEach(el => { const nav = el.parentElement.querySelector('.tg-nav'); new Swiper(el, { slidesPerView: 'auto', spaceBetween: 12, grabCursor: true, navigation: nav ? { prevEl: nav.querySelector('[data-dir="-1"]'), nextEl: nav.querySelector('[data-dir="1"]') } : false }); });
+        /* Taymer: sanani shu yerda o'zgartiring (Toshkent vaqti, +05:00) */
+        const START_AT = '2026-12-22T20:00:00+05:00';
+        (() => {
+            const end = Date.parse(START_AT);
+            const cells = {};
+            document.querySelectorAll('#timer [data-u]').forEach((b) => { cells[b.dataset.u] = b; });
+            const pad = (n) => String(n).padStart(2, '0');
+            const set = (u, v) => {
+                const b = cells[u];
+                if (!b || b.textContent === v) return;
+                b.textContent = v;
+                b.classList.remove('flash');
+                void b.offsetWidth;
+                b.classList.add('flash');
+            };
+            const tick = () => {
+                let t = Math.max(0, Math.floor((end - Date.now()) / 1000));
+                set('d', pad(Math.floor(t / 86400))); t %= 86400;
+                set('h', pad(Math.floor(t / 3600))); t %= 3600;
+                set('m', pad(Math.floor(t / 60)));
+                set('s', pad(t % 60));
+            };
+            tick();
+            setInterval(tick, 1000);
+        })();
+
+        /* Ovoz tugmasi: video ovozsiz boshlanadi, bosilganda boshidan ovoz bilan qayta boshlanadi */
+        (() => {
+            const video = document.getElementById('promo-video');
+            const sound = document.getElementById('video-sound');
+            if (!video || !sound) return;
+            video.play().catch(() => { });
+            sound.addEventListener('click', () => {
+                video.loop = false;
+                video.currentTime = 0;
+                video.muted = false;
+                video.controls = true;
+                video.play().catch(() => { video.muted = true; video.play().catch(() => { }); });
+                sound.hidden = true;
+            });
+        })();
+
+        /* Raqam serverdan olinadi. Javob bo'lmasa, yuqoridagi 478 qoladi. */
+        fetch('/praktikum/stats/hit?count=joined', { credentials: 'omit' })
+            .then((r) => (r.ok ? r.json() : null))
+            .then((d) => {
+                const n = d && d.joined;
+                if (Number.isInteger(n) && n > 0) {
+                    document.getElementById('joined-n').textContent =
+                        String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+                }
+            })
+            .catch(() => { });   
+    </script>
+</body>
+
+</html>
